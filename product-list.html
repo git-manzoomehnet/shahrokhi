@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>پرگولا متحرک | گروه ساختمانی شاهرخی</title>
+    <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js")</script>
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/effects.css" rel="stylesheet" />
+  </head>
+  <body class="bg-white font-yekan text-ink">
+    <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+      <filter id="to-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" />
+      </filter>
+      <filter id="to-brand" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0 0 0 0 0.114  0 0 0 0 0.098  0 0 0 0 0.29  0 0 0 1 0" />
+      </filter>
+    </svg>
+    <header id="site-header" class="group/header fixed inset-x-0 top-0 z-50 text-ink" data-scrolled="true" data-solid data-light data-menu="">
+      <a href="blog-list.html" class="block max-h-[100px] overflow-hidden transition-[max-height] duration-500 group-data-[scrolled=true]/header:max-h-0">
+        <picture><source media="(max-width: 1023px)" srcset="images/top-ba-mbr.png" width="658" height="62" /><img src="images/top-bar.png" alt="حضور گروه ساختمانی شاهرخی در نمایشگاه ایران ریتل شو" width="1600" height="62" loading="lazy" class="block h-auto w-full" /></picture>
+      </a>
+      <div class="relative border-b border-transparent bg-transparent transition-colors duration-300 group-data-[scrolled=true]/header:border-line group-data-[scrolled=true]/header:bg-white group-data-[menu=mobile]/header:border-line group-data-[menu=mobile]/header:bg-white group-data-[menu=products]/header:border-line group-data-[menu=products]/header:bg-white">
+        <div class="wrap flex h-[70px] items-center transition-[height] duration-500 ease-out lg:h-[97px] group-data-[compact=true]/header:h-[58px] lg:group-data-[compact=true]/header:h-[70px]">
+          <nav aria-label="منوی اصلی" class="h-full max-lg:hidden" data-reveal="right">
+            <ul class="flex h-full items-center gap-8 text-base font-normal text-white transition-colors duration-300 group-data-[scrolled=true]/header:text-ink group-data-[menu=products]/header:text-ink">
+              <li class="flex h-full items-center"><a href="index.html" class="transition-colors hover:text-leaf">صفحه نخست</a></li>
+              <li class="relative flex h-full items-center after:absolute after:inset-x-0 after:-bottom-px after:h-px after:bg-leaf after:opacity-0 after:transition-opacity hover:after:opacity-100 group-data-[menu=products]/header:after:opacity-100" data-menu-trigger="products">
+                <a href="product-list.html" class="transition-colors hover:text-leaf" aria-haspopup="true" aria-expanded="false" aria-controls="mega-products">محصولات</a>
+              </li>
+              <li class="flex h-full items-center"><a href="product-list.html" class="transition-colors hover:text-leaf">سیستم ها</a></li>
+              <li class="flex h-full items-center"><a href="services-list.html" class="transition-colors hover:text-leaf">خدمات</a></li>
+              <li class="flex h-full items-center"><a href="project-list.html" class="transition-colors hover:text-leaf">پروژه ها</a></li>
+              <li class="flex h-full items-center"><a href="about.html" class="transition-colors hover:text-leaf">درباره ما</a></li>
+              <li class="flex h-full items-center"><a href="branches.html" class="transition-colors hover:text-leaf">نمایندگی ها</a></li>
+              <li class="flex h-full items-center"><a href="blog-list.html" class="transition-colors hover:text-leaf">بلاگ</a></li>
+              <li class="flex h-full items-center"><a href="contact.html" class="transition-colors hover:text-leaf">تماس با ما</a></li>
+            </ul>
+          </nav>
+          <button type="button" data-mobile-toggle aria-label="منو" aria-expanded="false" aria-controls="mobile-menu" class="flex h-5 w-7 items-center justify-center lg:hidden">
+            <img src="images/menu.svg" alt="" width="28" height="20" loading="lazy" class="[filter:none] transition-[filter] duration-300 group-data-[scrolled=true]/header:[filter:url(#to-brand)] group-data-[menu=mobile]/header:[filter:url(#to-brand)]" />
+          </button>
+          <button type="button" data-search-open aria-label="جستجو" aria-expanded="false" aria-controls="search-panel" class="me-auto ms-4 flex size-7 items-center justify-center group-data-[search=true]/header:invisible lg:ms-8">
+            <img src="images/search.svg" alt="" width="28" height="28" loading="lazy" class="[filter:none] transition-[filter] duration-300 group-data-[scrolled=true]/header:[filter:url(#to-brand)] group-data-[menu=mobile]/header:[filter:url(#to-brand)] group-data-[menu=products]/header:[filter:url(#to-brand)]" />
+          </button>
+          <a href="index.html" class="max-lg:order-last" data-reveal="left" data-delay="200">
+            <img src="images/logo.svg" alt="لوگوی گروه ساختمانی شاهرخی" width="65" height="65" loading="lazy" class="size-[65px] transition-[filter] duration-500 lg:size-[94px] lg:group-data-[compact=true]/header:size-[62px] [filter:none] group-data-[scrolled=true]/header:[filter:url(#to-brand)] group-data-[menu=mobile]/header:[filter:url(#to-brand)] group-data-[menu=products]/header:[filter:url(#to-brand)]" />
+          </a>
+        </div>
+
+        <div id="mega-products" class="invisible absolute inset-x-0 top-full h-[548px] max-h-[calc(100svh-110px)] bg-white/92 opacity-0 backdrop-blur-2xl [clip-path:inset(0_0_100%_0)] transition-[opacity,visibility,clip-path] duration-[600ms] ease-[cubic-bezier(.65,0,.35,1)] group-data-[menu=products]/header:visible group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[clip-path:inset(0)]" data-mega-panel="products">
+          <div class="thin-scroll relative h-full overflow-y-auto overscroll-contain pb-10">
+          <div class="wrap flex pb-12 pt-11">
+            <ul class="mt-[73px] w-[332px] shrink-0 max-xl:w-[260px]">
+              <li style="--i:0" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="0" data-active="true" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">پروفیل</a>
+              </li>
+              <li style="--i:1" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="1" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">پنل</a>
+              </li>
+              <li style="--i:2" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="2" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">پنل دکوراتیو</a>
+              </li>
+              <li style="--i:3" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="3" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">سایدینگ</a>
+              </li>
+              <li style="--i:4" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="4" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">سفارشی سازی</a>
+              </li>
+              <li style="--i:5" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="5" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">کلدینگ</a>
+              </li>
+              <li style="--i:6" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="6" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">مبلمان شهری</a>
+              </li>
+            </ul>
+            <div class="relative ms-[clamp(32px,9.8vw,134px)] aspect-square min-w-0 max-w-[440px] flex-1 scale-95 opacity-0 transition-[opacity,scale] duration-700 group-data-[menu=products]/header:scale-100 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:350ms]">
+              <img src="images/img-menu2.png" alt="تصویر سه‌بعدی پروفیل شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="0" data-active="true" class="absolute inset-0 h-full w-full object-contain mix-blend-multiply opacity-0 transition-opacity duration-500 data-[active=true]:opacity-100" />
+            </div>
+            <div class="relative ms-5 aspect-square min-w-0 max-w-[440px] flex-1 scale-95 opacity-0 transition-[opacity,scale] duration-700 group-data-[menu=products]/header:scale-100 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:480ms]">
+              <img src="images/img-menu1.png" alt="نمونه اجرای پروفیل شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="0" data-active="true" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m2.png" alt="نمونه اجرای پنل شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="1" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m3.png" alt="نمونه اجرای پنل دکوراتیو شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="2" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m4.png" alt="نمونه اجرای سایدینگ شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="3" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m5.png" alt="نمونه اجرای سفارشی سازی شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="4" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m6.png" alt="نمونه اجرای کلدینگ شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="5" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m7.png" alt="نمونه اجرای مبلمان شهری شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="6" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div id="mobile-menu" class="thin-scroll invisible absolute inset-x-0 top-full h-[calc(100svh-70px)] group-data-[compact=true]/header:h-[calc(100svh-58px)] overflow-y-auto bg-white/95 opacity-0 backdrop-blur-2xl transition-[opacity,visibility] duration-300 group-data-[menu=mobile]/header:visible group-data-[menu=mobile]/header:opacity-100 lg:hidden">
+          <div class="flex min-h-full flex-col px-6 pb-8 pt-4">
+            <ul class="text-xl font-medium">
+            <li class="m-item border-b border-brand/10" style="--i:0"><a href="index.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">صفحه نخست<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+              <li data-mobile-sub class="group/sub m-item border-b border-brand/10" style="--i:1">
+                <button type="button" data-mobile-sub-toggle aria-expanded="false" class="flex h-[56px] w-full items-center justify-between transition-colors hover:text-leaf group-data-[open=true]/sub:text-leaf">
+                  محصولات
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-data-[open=true]/sub:rotate-180"><path d="m2 4.5 5 5 5-5" /></svg>
+                </button>
+                <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 group-data-[open=true]/sub:grid-rows-[1fr]">
+                  <ul class="ms-1 min-h-0 overflow-hidden border-s-2 border-leaf/40 ps-4">
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">پروفیل</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">پنل</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">پنل دکوراتیو</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">سایدینگ</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">سفارشی سازی</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">کلدینگ</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">مبلمان شهری</a></li>
+                  </ul>
+                </div>
+              </li>
+            <li class="m-item border-b border-brand/10" style="--i:2"><a href="product-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">سیستم ها<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:3"><a href="services-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">خدمات<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:4"><a href="project-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">پروژه ها<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:5"><a href="about.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">درباره ما<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:6"><a href="branches.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">نمایندگی ها<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:7"><a href="blog-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">بلاگ<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:8"><a href="contact.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">تماس با ما<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            </ul>
+
+            <div class="m-item mt-auto pt-8" style="--i:9">
+              <a href="tel:02177732000" class="flex h-12 items-center justify-center gap-2 rounded-full bg-brand text-base text-white transition-colors hover:bg-pill" dir="ltr">
+                <img src="images/cal.svg" alt="" width="20" height="20" loading="lazy" />
+                ۰۲۱ ۷۷۷۳۲۰۰۰
+              </a>
+              <address class="mt-5 flex items-start justify-center gap-2 text-center text-sm not-italic leading-7 text-[#6f6e6b]">
+                <img src="images/location.svg" alt="" width="18" height="18" loading="lazy" class="mt-1.5 [filter:url(#to-brand)]" />
+                تهران، تهرانپارس، فلکه اول، خیابان امیری طائمه، پلاک 109
+              </address>
+              <div class="mt-5 flex items-center justify-center gap-8">
+                <a href="#" target="_blank" rel="noopener" aria-label="اینستاگرام"><img src="images/instagram.svg" alt="اینستاگرام شاهرخی" width="24" height="24" loading="lazy" class="[filter:url(#to-brand)]" /></a>
+                <a href="#" target="_blank" rel="noopener" aria-label="لینکدین"><img src="images/linkidin.svg" alt="لینکدین شاهرخی" width="29" height="24" loading="lazy" class="[filter:url(#to-brand)]" /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <div id="search-panel" role="dialog" aria-label="جستجو" aria-hidden="true" data-state="idle" class="invisible fixed inset-0 z-[-1] overflow-y-auto bg-white pt-[110px] opacity-0 transition-[opacity,visibility,clip-path] duration-500 [clip-path:inset(0_0_100%_0)] data-[open=true]:visible data-[open=true]:opacity-100 data-[open=true]:[clip-path:inset(0)] lg:pt-[250px]">
+      <div class="wrap">
+        <button type="button" data-search-close class="block text-base text-ink transition-colors hover:text-leaf">بستن جستجو</button>
+        <form data-search-form role="search" action="#" class="mt-[260px] flex h-14 items-center border border-brand lg:mt-[149px]">
+          <label for="search-input" class="sr-only">جستجو کنید</label>
+          <input id="search-input" type="search" name="q" autocomplete="off" placeholder="جستجو کنید..." class="h-full min-w-0 flex-1 bg-transparent px-[13px] text-base text-ink outline-none placeholder:text-ink/80" />
+          <button type="submit" aria-label="جستجو" class="me-[10px] flex size-8 items-center justify-center">
+            <img src="images/search.svg" alt="" width="28" height="28" loading="lazy" class="[filter:url(#to-brand)]" />
+          </button>
+        </form>
+        <p data-search-empty hidden role="status" class="mt-[65px] text-center text-lg leading-[34px] text-black lg:mt-[126px] lg:text-xl">با عرض پوزش مطلبی پیدا نشد. واژه دیگری را جست و جو نمایید.</p>
+      </div>
+    </div>
+    </header>
+
+    <main class="pb-[70px] pt-[130px] lg:pb-[90px] lg:pt-[177px]">
+      <div class="wrap">
+        <div class="flex items-center justify-between border-b border-[#8e8cb8] pb-[13px]">
+          <h1 data-reveal="right" class="text-xl font-medium text-black lg:text-[26px] lg:leading-10">پرگولا متحرک</h1>
+          <button type="button" data-reveal="left" data-filter-open aria-haspopup="dialog" aria-expanded="false" aria-controls="filter-panel" aria-label="فیلتر" class="flex items-center gap-2.5 text-base text-ink transition-colors hover:text-leaf">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 5h5m5 0h8M2 11h9m5 0h4M2 17h3m5 0h10" /><circle cx="9.5" cy="5" r="2.2" /><circle cx="13.5" cy="11" r="2.2" /><circle cx="7.5" cy="17" r="2.2" /></svg>
+            <span class="max-sm:hidden">فیلتر</span><span data-filter-count hidden class="flex size-5 items-center justify-center rounded-full bg-brand text-[11px] leading-none text-white">0</span>
+          </button>
+        </div>
+        <nav aria-label="مسیر صفحه" class="mt-3 text-xs text-[#7b79b0] sm:text-[13px]">
+          <ol class="flex flex-wrap items-center gap-x-2">
+            <li><a href="index.html" class="hover:text-leaf">خانه</a></li>
+            <li aria-hidden="true">|</li>
+            <li><a href="#" class="hover:text-leaf">سیستم ها</a></li>
+            <li aria-hidden="true">|</li>
+            <li aria-current="page">پرگولای سقف متحرک شیشه‌ای Dream Plus</li>
+          </ol>
+        </nav>
+
+        <ul class="mt-[34px] grid grid-cols-1 gap-x-5 gap-y-[47px] sm:grid-cols-2 lg:mt-[37px] lg:grid-cols-3">
+          <li data-reveal="curtain" data-delay="0">
+            <a href="#" class="group/p block">
+              <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="images/p5.png" alt="نمونه پرگولای متحرک کالی با پنل طرح‌دار" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                <img src="images/p5-hover.png" alt="" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full object-cover opacity-0 transition-[opacity,scale] duration-500 scale-105 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+              </span>
+              <span class="mt-4 block text-center text-base text-ink">کالی</span>
+            </a>
+          </li>
+          <li data-reveal="curtain" data-delay="150">
+            <a href="#" class="group/p block">
+              <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="images/p3.png" alt="نمونه پرگولای متحرک اولیور" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                <img src="images/p3-hover.png" alt="" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full object-cover opacity-0 transition-[opacity,scale] duration-500 scale-105 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+              </span>
+              <span class="mt-4 block text-center text-base text-ink">اولیور</span>
+            </a>
+          </li>
+          <li data-reveal="curtain" data-delay="300">
+            <a href="#" class="group/p block">
+              <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="images/p1.png" alt="نمونه پرگولای متحرک لیلا" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                <img src="images/p1-hover.png" alt="" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full object-cover opacity-0 transition-[opacity,scale] duration-500 scale-105 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+              </span>
+              <span class="mt-4 block text-center text-base text-ink">لیلا</span>
+            </a>
+          </li>
+          <li data-reveal="curtain" data-delay="0">
+            <a href="#" class="group/p block">
+              <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="images/p1.png" alt="نمونه پرگولای متحرک لیلا" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                <img src="images/p1-hover.png" alt="" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full object-cover opacity-0 transition-[opacity,scale] duration-500 scale-105 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+              </span>
+              <span class="mt-4 block text-center text-base text-ink">لیلا</span>
+            </a>
+          </li>
+          <li data-reveal="curtain" data-delay="150">
+            <a href="#" class="group/p block">
+              <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="images/p4.png" alt="نمونه پرگولای متحرک کالی با پنل لوور" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                <img src="images/p4-hover.png" alt="" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full object-cover opacity-0 transition-[opacity,scale] duration-500 scale-105 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+              </span>
+              <span class="mt-4 block text-center text-base text-ink">کالی</span>
+            </a>
+          </li>
+          <li data-reveal="curtain" data-delay="300">
+            <a href="#" class="group/p block">
+              <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="images/p2.png" alt="نمونه پرگولای متحرک ریو" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                <img src="images/p2-hover.png" alt="" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full object-cover opacity-0 transition-[opacity,scale] duration-500 scale-105 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+              </span>
+              <span class="mt-4 block text-center text-base text-ink">ریو</span>
+            </a>
+          </li>
+          <li data-reveal="curtain" data-delay="0">
+            <a href="#" class="group/p block">
+              <span class="relative block aspect-square overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="images/p3.png" alt="نمونه پرگولای متحرک اولیور" width="462" height="462" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0 group-focus-visible/p:opacity-0" />
+                <img src="images/p3-hover.png" alt="" width="462" height="462" loading="lazy" aria-hidden="true" class="absolute inset-0 size-full object-cover opacity-0 transition-[opacity,scale] duration-500 scale-105 group-hover/p:scale-100 group-hover/p:opacity-100 group-focus-visible/p:scale-100 group-focus-visible/p:opacity-100" />
+              </span>
+              <span class="mt-4 block text-center text-base text-ink">اولیور</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    <!-- filter drawer -->
+    <div id="filter-root" data-open="false" class="group/f">
+      <div data-filter-overlay class="invisible fixed inset-0 z-[60] bg-black/30 opacity-0 backdrop-blur-sm transition-[opacity,visibility] duration-500 group-data-[open=true]/f:visible group-data-[open=true]/f:opacity-100"></div>
+      <aside id="filter-panel" role="dialog" aria-modal="true" aria-labelledby="filter-title" aria-hidden="true" class="invisible fixed inset-y-0 right-0 z-[61] flex w-full translate-x-full flex-col bg-[#ececec] transition-[transform,visibility] duration-500 ease-[cubic-bezier(.22,1,.36,1)] group-data-[open=true]/f:visible group-data-[open=true]/f:translate-x-0 md:w-[min(625px,48vw)] md:min-w-[440px]">
+        <form data-filter-form class="flex min-h-0  flex-col px-[35px] pb-[26px] pt-[18px] md:ps-[100px] md:pe-[100px] md:pt-[56px]">
+          <div class="flex flex-col items-start">
+            <button type="button" data-filter-close aria-label="بستن فیلتر" class="-me-2 self-start p-2 transition-colors hover:text-leaf md:-me-2.5"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 3 20 20M23 3 3 23"/></svg></button>
+            <h2 id="filter-title" class="mt-4 text-[24px] font-normal leading-10 md:mt-0">فیلتر</h2>
+          </div>
+
+          <div class="filter-scroll thin-scroll mt-4 min-h-0 flex-1 overflow-y-auto pe-1 md:mt-5">
+          <div class="border-b border-ink">
+            <h3><button type="button" data-filter-group aria-expanded="true" aria-controls="fg-material" class="group/g flex h-[60px] w-full items-center justify-between gap-4 text-start text-[16px] font-normal leading-6 transition-colors hover:text-leaf">متریال<svg width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true" class="shrink-0 transition-transform duration-300 group-aria-expanded/g:rotate-180"><path d="m1 1.5 6 6 6-6"/></svg></button></h3>
+            <div id="fg-material" class="acc-panel" data-open="true"><div><ul class="filter-scroll thin-scroll max-h-[260px] overflow-y-auto pe-2"><li><label for="f-m1" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-m1" type="checkbox" name="material" value="آلومینیوم" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>آلومینیوم</span></label></li><li><label for="f-m2" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-m2" type="checkbox" name="material" value="پلکسی گلس" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>پلکسی گلس</span></label></li><li><label for="f-m3" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-m3" type="checkbox" name="material" value="جی آر پی" checked class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>جی آر پی</span></label></li><li><label for="f-m4" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-m4" type="checkbox" name="material" value="گالوانیزه" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>گالوانیزه</span></label></li></ul></div></div>
+          </div>
+          <div class="border-b border-ink">
+            <h3><button type="button" data-filter-group aria-expanded="false" aria-controls="fg-coating" class="group/g flex h-[60px] w-full items-center justify-between gap-4 text-start text-[16px] font-normal leading-6 transition-colors hover:text-leaf">پوشش<svg width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true" class="shrink-0 transition-transform duration-300 group-aria-expanded/g:rotate-180"><path d="m1 1.5 6 6 6-6"/></svg></button></h3>
+            <div id="fg-coating" class="acc-panel"><div><ul class="filter-scroll thin-scroll max-h-[260px] overflow-y-auto pe-2"><li><label for="f-c1" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-c1" type="checkbox" name="coating" value="رنگ الکترواستاتیک" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>رنگ الکترواستاتیک</span></label></li><li><label for="f-c2" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-c2" type="checkbox" name="coating" value="روکش چوب طبیعی" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>روکش چوب طبیعی</span></label></li><li><label for="f-c3" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-c3" type="checkbox" name="coating" value="آنودایز" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>آنودایز</span></label></li><li><label for="f-c4" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-c4" type="checkbox" name="coating" value="گالوانیزه گرم" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>گالوانیزه گرم</span></label></li></ul></div></div>
+          </div>
+          <div class="border-b border-ink">
+            <h3><button type="button" data-filter-group aria-expanded="false" aria-controls="fg-brand" class="group/g flex h-[60px] w-full items-center justify-between gap-4 text-start text-[16px] font-normal leading-6 transition-colors hover:text-leaf">برند<svg width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true" class="shrink-0 transition-transform duration-300 group-aria-expanded/g:rotate-180"><path d="m1 1.5 6 6 6-6"/></svg></button></h3>
+            <div id="fg-brand" class="acc-panel"><div><ul class="filter-scroll thin-scroll max-h-[260px] overflow-y-auto pe-2"><li><label for="f-b1" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-b1" type="checkbox" name="brand" value="ماتک" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>ماتک</span></label></li><li><label for="f-b2" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-b2" type="checkbox" name="brand" value="تکنووود" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>تکنووود</span></label></li><li><label for="f-b3" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-b3" type="checkbox" name="brand" value="شاهرخی" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>شاهرخی</span></label></li><li><label for="f-b4" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-b4" type="checkbox" name="brand" value="سومفی" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>سومفی</span></label></li><li><label for="f-b5" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-b5" type="checkbox" name="brand" value="سایوِن" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>سایوِن</span></label></li><li><label for="f-b6" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-b6" type="checkbox" name="brand" value="کوپون" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>کوپون</span></label></li><li><label for="f-b7" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-b7" type="checkbox" name="brand" value="نایس" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>نایس</span></label></li></ul></div></div>
+          </div>
+          <div class="border-b border-ink">
+            <h3><button type="button" data-filter-group aria-expanded="false" aria-controls="fg-usage" class="group/g flex h-[60px] w-full items-center justify-between gap-4 text-start text-[16px] font-normal leading-6 transition-colors hover:text-leaf">کاربرد<svg width="14" height="9" viewBox="0 0 14 9" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true" class="shrink-0 transition-transform duration-300 group-aria-expanded/g:rotate-180"><path d="m1 1.5 6 6 6-6"/></svg></button></h3>
+            <div id="fg-usage" class="acc-panel"><div><ul class="filter-scroll thin-scroll max-h-[260px] overflow-y-auto pe-2"><li><label for="f-u1" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-u1" type="checkbox" name="usage" value="ویلا" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>ویلا</span></label></li><li><label for="f-u2" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-u2" type="checkbox" name="usage" value="رستوران و کافه" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>رستوران و کافه</span></label></li><li><label for="f-u3" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-u3" type="checkbox" name="usage" value="هتل" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>هتل</span></label></li><li><label for="f-u4" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-u4" type="checkbox" name="usage" value="فضای باز" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>فضای باز</span></label></li><li><label for="f-u5" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-u5" type="checkbox" name="usage" value="تراس" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>تراس</span></label></li><li><label for="f-u6" class="group/o flex cursor-pointer items-center gap-3 py-[9px] text-[14px] leading-6 transition-colors hover:text-leaf"><input id="f-u6" type="checkbox" name="usage" value="مجتمع تجاری" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span><span>مجتمع تجاری</span></label></li></ul></div></div>
+          </div>
+          <div class="border-b border-ink"><label for="f-fixed" class="flex h-[60px] cursor-pointer items-center justify-between gap-4 text-[16px] leading-6 transition-colors hover:text-leaf"><span>ثابت</span><input id="f-fixed" type="checkbox" name="type" value="ثابت" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span></label></div>
+          <div class="border-b border-ink"><label for="f-motor" class="flex h-[60px] cursor-pointer items-center justify-between gap-4 text-[16px] leading-6 transition-colors hover:text-leaf"><span>متحرک</span><input id="f-motor" type="checkbox" name="type" value="متحرک" class="peer sr-only" /><span class="flex size-[17px] shrink-0 items-center justify-center rounded-full border border-ink transition-colors peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-leaf" aria-hidden="true"></span></label></div>
+          </div>
+
+          <div class="mt-5 flex flex-col gap-3 md:mt-6">
+            <button type="reset" data-filter-clear class="h-[52px] rounded-t-[26px] bg-[#d9d9d9] text-[14px] leading-6 transition-colors hover:bg-[#cfcfcf]">حذف همه فیلترها</button>
+            <button type="button" data-filter-apply class="h-[52px] rounded-t-[26px] bg-brand text-[14px] leading-6 text-white transition-colors hover:bg-leaf">اعمال فیلتر</button>
+          </div>
+        </form>
+      </aside>
+    </div>
+    <script src="js/pg-filter.js"></script>
+    </main>
+
+    <footer class="bg-[#1c1d4d] text-white">
+      <div class="wrap">
+        <div class="md:flex md:h-[98px] md:items-center md:border-b md:border-white md:pt-1">
+          <a href="index.html" data-reveal="right" aria-label="شاهرخی" class="max-md:flex max-md:justify-center max-md:border-b max-md:border-white max-md:py-[22px]">
+            <img src="images/logo-footer.svg" alt="لوگوی گروه ساختمانی شاهرخی" width="94" height="94" loading="lazy" class="size-[94px]" />
+          </a>
+          <div class="max-md:flex max-md:flex-col max-md:items-center max-md:gap-8 max-md:border-b max-md:border-white max-md:py-[30px] md:contents">
+            <address data-reveal="right" data-delay="150" class="flex items-center gap-2 text-sm not-italic max-md:flex-col max-md:text-center md:me-auto md:ms-3 md:text-base">
+              <img src="images/location.svg" alt="" width="24" height="24" loading="lazy" />
+              تهران، تهرانپارس، فلکه اول، خیابان امیری طائمه، پلاک 109
+            </address>
+            <div data-reveal="left" data-delay="150" class="flex items-center gap-6 max-md:flex-col max-md:gap-8">
+              <a href="tel:02177732000" class="flex items-center gap-2 text-sm max-md:flex-col max-md:text-base max-md:font-medium md:text-base" dir="ltr">
+                <img src="images/cal.svg" alt="" width="24" height="24" loading="lazy" />
+                ۰۲۱ ۷۷۷۳۲۰۰۰
+              </a>
+              <div class="flex items-center gap-6 max-md:gap-12">
+                <a href="#" target="_blank" rel="noopener" aria-label="اینستاگرام"><img src="images/instagram.svg" alt="اینستاگرام شاهرخی" width="24" height="24" loading="lazy" /></a>
+                <a href="#" target="_blank" rel="noopener" aria-label="لینکدین"><img src="images/linkidin.svg" alt="لینکدین شاهرخی" width="29" height="24" loading="lazy" /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-3 text-[13px] max-md:h-[62px] md:h-[85px]">
+          <span>طراحی سایت و بهینه‌سازی سایت</span>
+          <a href="#" target="_blank" rel="noopener" aria-label="نماسایت"><img src="images/nama-site.svg" alt="نماسایت" width="78" height="32" loading="lazy" class="h-8 w-auto" /></a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="contact-float" data-reveal="left" data-delay="900" class="group/float fixed bottom-4 left-5 z-40 md:bottom-9 md:left-[max(24px,calc((100vw-var(--sbw,0px)-1400px)/2))]" data-open="false">
+      <div class="flex h-[38px] items-center rounded-full bg-leaf pe-[18px] ps-[15px] text-white transition-colors duration-500 group-data-[open=true]/float:bg-pill group-data-[open=true]/float:ps-[25px]">
+        <button type="button" data-float-toggle aria-expanded="false" aria-label="باز و بسته کردن راه‌های ارتباطی" class="flex h-full items-center pe-2.5">
+          <img src="images/right-vector.svg" alt="" width="8" height="13" loading="lazy" class="transition-transform duration-500 group-data-[open=true]/float:rotate-180" />
+        </button>
+        <div class="flex max-w-0 items-center gap-[27px] overflow-hidden opacity-0 transition-all duration-500 group-data-[open=true]/float:max-w-[200px] group-data-[open=true]/float:pe-[11px] group-data-[open=true]/float:opacity-100">
+          <a href="tel:02177737000" aria-label="تماس تلفنی" class="shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2ZM14 3a7 7 0 0 1 7 7h-2a5 5 0 0 0-5-5V3Zm0 4a3 3 0 0 1 3 3h-2a1 1 0 0 0-1-1V7Z"/></svg>
+          </a>
+          <a href="#" target="_blank" rel="noopener" aria-label="واتساپ" class="shrink-0"><img src="images/ri_whatsapp-fill.svg" alt="واتساپ" width="22" height="22" loading="lazy" class="size-[22px]" /></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="تلگرام" class="shrink-0"><img src="images/ic_round-telegram.svg" alt="تلگرام" width="22" height="22" loading="lazy" class="size-[22px]" /></a>
+        </div>
+        <button type="button" data-float-toggle aria-expanded="false" aria-label="ارتباط با ما؛ باز و بسته کردن راه‌های ارتباطی" class="flex items-center gap-2.5 text-sm">
+          <span class="whitespace-nowrap">ارتباط با ما</span>
+          <img src="images/icon-chat.svg" alt="" width="22" height="22" loading="lazy" class="size-[22px]" />
+        </button>
+      </div>
+    </div>
+
+    <script src="js/common.js"></script>
+  </body>
+</html>

@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>پارامیس البت گاردن | پروژه های گروه ساختمانی شاهرخی</title>
+    <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js")</script>
+    <link href="css/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="css/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/effects.css" rel="stylesheet" />
+    <link href="css/responsive-banners.css" rel="stylesheet" />
+   
+  </head>
+  <body class="bg-white font-yekan text-ink">
+    <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+      <filter id="to-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" />
+      </filter>
+      <filter id="to-brand" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0 0 0 0 0.114  0 0 0 0 0.098  0 0 0 0 0.29  0 0 0 1 0" />
+      </filter>
+    </svg>
+    <header id="site-header" class="group/header fixed inset-x-0 top-0 z-50 text-ink" data-scrolled="false" data-solid data-menu="">
+      <a href="blog-list.html" class="block max-h-[100px] overflow-hidden transition-[max-height] duration-500 group-data-[scrolled=true]/header:max-h-0">
+        <picture><source media="(max-width: 1023px)" srcset="images/top-ba-mbr.png" width="658" height="62" /><img src="images/top-bar.png" alt="حضور گروه ساختمانی شاهرخی در نمایشگاه ایران ریتل شو" width="1600" height="62" loading="lazy" class="block h-auto w-full" /></picture>
+      </a>
+      <div class="relative border-b border-transparent bg-transparent transition-colors duration-300 group-data-[scrolled=true]/header:border-line group-data-[scrolled=true]/header:bg-white group-data-[menu=mobile]/header:border-line group-data-[menu=mobile]/header:bg-white group-data-[menu=products]/header:border-line group-data-[menu=products]/header:bg-white">
+        <div class="wrap flex h-[70px] items-center transition-[height] duration-500 ease-out lg:h-[97px] group-data-[compact=true]/header:h-[58px] lg:group-data-[compact=true]/header:h-[70px]">
+          <nav aria-label="منوی اصلی" class="h-full max-lg:hidden" data-reveal="right">
+            <ul class="flex h-full items-center gap-8 text-base font-normal text-white transition-colors duration-300 group-data-[scrolled=true]/header:text-ink group-data-[menu=products]/header:text-ink">
+              <li class="flex h-full items-center"><a href="index.html" class="transition-colors hover:text-leaf">صفحه نخست</a></li>
+              <li class="relative flex h-full items-center after:absolute after:inset-x-0 after:-bottom-px after:h-px after:bg-leaf after:opacity-0 after:transition-opacity hover:after:opacity-100 group-data-[menu=products]/header:after:opacity-100" data-menu-trigger="products">
+                <a href="product-list.html" class="transition-colors hover:text-leaf" aria-haspopup="true" aria-expanded="false" aria-controls="mega-products">محصولات</a>
+              </li>
+              <li class="flex h-full items-center"><a href="product-list.html" class="transition-colors hover:text-leaf">سیستم ها</a></li>
+              <li class="flex h-full items-center"><a href="services-list.html" class="transition-colors hover:text-leaf">خدمات</a></li>
+              <li class="flex h-full items-center"><a href="project-list.html" class="transition-colors hover:text-leaf">پروژه ها</a></li>
+              <li class="flex h-full items-center"><a href="about.html" class="transition-colors hover:text-leaf">درباره ما</a></li>
+              <li class="flex h-full items-center"><a href="branches.html" class="transition-colors hover:text-leaf">نمایندگی ها</a></li>
+              <li class="flex h-full items-center"><a href="blog-list.html" class="transition-colors hover:text-leaf">بلاگ</a></li>
+              <li class="flex h-full items-center"><a href="contact.html" class="transition-colors hover:text-leaf">تماس با ما</a></li>
+            </ul>
+          </nav>
+          <button type="button" data-mobile-toggle aria-label="منو" aria-expanded="false" aria-controls="mobile-menu" class="flex h-5 w-7 items-center justify-center lg:hidden">
+            <img src="images/menu.svg" alt="" width="28" height="20" loading="lazy" class="[filter:none] transition-[filter] duration-300 group-data-[scrolled=true]/header:[filter:url(#to-brand)] group-data-[menu=mobile]/header:[filter:url(#to-brand)]" />
+          </button>
+          <button type="button" data-search-open aria-label="جستجو" aria-expanded="false" aria-controls="search-panel" class="me-auto ms-4 flex size-7 items-center justify-center group-data-[search=true]/header:invisible lg:ms-8">
+            <img src="images/search.svg" alt="" width="28" height="28" loading="lazy" class="[filter:none] transition-[filter] duration-300 group-data-[scrolled=true]/header:[filter:url(#to-brand)] group-data-[menu=mobile]/header:[filter:url(#to-brand)] group-data-[menu=products]/header:[filter:url(#to-brand)]" />
+          </button>
+          <a href="index.html" class="max-lg:order-last" data-reveal="left" data-delay="200">
+            <img src="images/logo.svg" alt="لوگوی گروه ساختمانی شاهرخی" width="65" height="65" loading="lazy" class="size-[65px] transition-[filter] duration-500 lg:size-[94px] lg:group-data-[compact=true]/header:size-[62px] [filter:none] group-data-[scrolled=true]/header:[filter:url(#to-brand)] group-data-[menu=mobile]/header:[filter:url(#to-brand)] group-data-[menu=products]/header:[filter:url(#to-brand)]" />
+          </a>
+        </div>
+
+        <div id="mega-products" class="invisible absolute inset-x-0 top-full h-[548px] max-h-[calc(100svh-110px)] bg-white/92 opacity-0 backdrop-blur-2xl [clip-path:inset(0_0_100%_0)] transition-[opacity,visibility,clip-path] duration-[600ms] ease-[cubic-bezier(.65,0,.35,1)] group-data-[menu=products]/header:visible group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[clip-path:inset(0)]" data-mega-panel="products">
+          <div class="thin-scroll relative h-full overflow-y-auto overscroll-contain pb-10">
+          <div class="wrap flex pb-12 pt-11">
+            <ul class="mt-[73px] w-[332px] shrink-0 max-xl:w-[260px]">
+              <li style="--i:0" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="0" data-active="true" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">پروفیل</a>
+              </li>
+              <li style="--i:1" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="1" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">پنل</a>
+              </li>
+              <li style="--i:2" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="2" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">پنل دکوراتیو</a>
+              </li>
+              <li style="--i:3" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="3" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">سایدینگ</a>
+              </li>
+              <li style="--i:4" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="4" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">سفارشی سازی</a>
+              </li>
+              <li style="--i:5" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="5" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">کلدینگ</a>
+              </li>
+              <li style="--i:6" class="translate-y-5 opacity-0 transition-[opacity,translate] duration-500 group-data-[menu=products]/header:translate-y-0 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:calc(220ms+var(--i)*60ms)]">
+                <a href="product-list.html" data-mega-item="6" data-active="false" class="block h-[44px] border-b border-[#b7b7b7] pt-3 text-base leading-6 text-[#838280] transition-[color,padding] duration-300 hover:text-black focus-visible:text-black data-[active=true]:pe-3 data-[active=true]:text-black">مبلمان شهری</a>
+              </li>
+            </ul>
+            <div class="relative ms-[clamp(32px,9.8vw,134px)] aspect-square min-w-0 max-w-[440px] flex-1 scale-95 opacity-0 transition-[opacity,scale] duration-700 group-data-[menu=products]/header:scale-100 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:350ms]">
+              <img src="images/img-menu2.png" alt="تصویر سه‌بعدی پروفیل شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="0" data-active="true" class="absolute inset-0 h-full w-full object-contain mix-blend-multiply opacity-0 transition-opacity duration-500 data-[active=true]:opacity-100" />
+            </div>
+            <div class="relative ms-5 aspect-square min-w-0 max-w-[440px] flex-1 scale-95 opacity-0 transition-[opacity,scale] duration-700 group-data-[menu=products]/header:scale-100 group-data-[menu=products]/header:opacity-100 group-data-[menu=products]/header:[transition-delay:480ms]">
+              <img src="images/img-menu1.png" alt="نمونه اجرای پروفیل شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="0" data-active="true" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m2.png" alt="نمونه اجرای پنل شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="1" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m3.png" alt="نمونه اجرای پنل دکوراتیو شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="2" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m4.png" alt="نمونه اجرای سایدینگ شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="3" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m5.png" alt="نمونه اجرای سفارشی سازی شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="4" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m6.png" alt="نمونه اجرای کلدینگ شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="5" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+              <img src="images/m7.png" alt="نمونه اجرای مبلمان شهری شاهرخی" width="440" height="440" loading="lazy" data-mega-photo="6" data-active="false" class="absolute inset-0 h-full w-full scale-105 rounded-lg object-cover opacity-0 transition-[opacity,scale] duration-700 data-[active=true]:scale-100 data-[active=true]:opacity-100" />
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div id="mobile-menu" class="thin-scroll invisible absolute inset-x-0 top-full h-[calc(100svh-70px)] group-data-[compact=true]/header:h-[calc(100svh-58px)] overflow-y-auto bg-white/95 opacity-0 backdrop-blur-2xl transition-[opacity,visibility] duration-300 group-data-[menu=mobile]/header:visible group-data-[menu=mobile]/header:opacity-100 lg:hidden">
+          <div class="flex min-h-full flex-col px-6 pb-8 pt-4">
+            <ul class="text-xl font-medium">
+            <li class="m-item border-b border-brand/10" style="--i:0"><a href="index.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">صفحه نخست<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+              <li data-mobile-sub class="group/sub m-item border-b border-brand/10" style="--i:1">
+                <button type="button" data-mobile-sub-toggle aria-expanded="false" class="flex h-[56px] w-full items-center justify-between transition-colors hover:text-leaf group-data-[open=true]/sub:text-leaf">
+                  محصولات
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-data-[open=true]/sub:rotate-180"><path d="m2 4.5 5 5 5-5" /></svg>
+                </button>
+                <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 group-data-[open=true]/sub:grid-rows-[1fr]">
+                  <ul class="ms-1 min-h-0 overflow-hidden border-s-2 border-leaf/40 ps-4">
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">پروفیل</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">پنل</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">پنل دکوراتیو</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">سایدینگ</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">سفارشی سازی</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">کلدینگ</a></li>
+                  <li><a href="product-list.html" class="block py-3 text-base font-normal text-[#6f6e6b] transition-colors hover:text-leaf">مبلمان شهری</a></li>
+                  </ul>
+                </div>
+              </li>
+            <li class="m-item border-b border-brand/10" style="--i:2"><a href="product-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">سیستم ها<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:3"><a href="services-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">خدمات<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:4"><a href="project-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">پروژه ها<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:5"><a href="about.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">درباره ما<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:6"><a href="branches.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">نمایندگی ها<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:7"><a href="blog-list.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">بلاگ<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            <li class="m-item border-b border-brand/10" style="--i:8"><a href="contact.html" class="group/item flex h-[56px] items-center justify-between transition-colors hover:text-leaf">تماس با ما<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="text-leaf transition-transform duration-300 group-hover/item:-translate-x-1"><path d="M6.5 1 1.5 7l5 6" /></svg></a></li>
+            </ul>
+
+            <div class="m-item mt-auto pt-8" style="--i:9">
+              <a href="tel:02177732000" class="flex h-12 items-center justify-center gap-2 rounded-full bg-brand text-base text-white transition-colors hover:bg-pill" dir="ltr">
+                <img src="images/cal.svg" alt="" width="20" height="20" loading="lazy" />
+                ۰۲۱ ۷۷۷۳۲۰۰۰
+              </a>
+              <address class="mt-5 flex items-start justify-center gap-2 text-center text-sm not-italic leading-7 text-[#6f6e6b]">
+                <img src="images/location.svg" alt="" width="18" height="18" loading="lazy" class="mt-1.5 [filter:url(#to-brand)]" />
+                تهران، تهرانپارس، فلکه اول، خیابان امیری طائمه، پلاک 109
+              </address>
+              <div class="mt-5 flex items-center justify-center gap-8">
+                <a href="#" target="_blank" rel="noopener" aria-label="اینستاگرام"><img src="images/instagram.svg" alt="اینستاگرام شاهرخی" width="24" height="24" loading="lazy" class="[filter:url(#to-brand)]" /></a>
+                <a href="#" target="_blank" rel="noopener" aria-label="لینکدین"><img src="images/linkidin.svg" alt="لینکدین شاهرخی" width="29" height="24" loading="lazy" class="[filter:url(#to-brand)]" /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    <div id="search-panel" role="dialog" aria-label="جستجو" aria-hidden="true" data-state="idle" class="invisible fixed inset-0 z-[-1] overflow-y-auto bg-white pt-[110px] opacity-0 transition-[opacity,visibility,clip-path] duration-500 [clip-path:inset(0_0_100%_0)] data-[open=true]:visible data-[open=true]:opacity-100 data-[open=true]:[clip-path:inset(0)] lg:pt-[250px]">
+      <div class="wrap">
+        <button type="button" data-search-close class="block text-base text-ink transition-colors hover:text-leaf">بستن جستجو</button>
+        <form data-search-form role="search" action="#" class="mt-[260px] flex h-14 items-center border border-brand lg:mt-[149px]">
+          <label for="search-input" class="sr-only">جستجو کنید</label>
+          <input id="search-input" type="search" name="q" autocomplete="off" placeholder="جستجو کنید..." class="h-full min-w-0 flex-1 bg-transparent px-[13px] text-base text-ink outline-none placeholder:text-ink/80" />
+          <button type="submit" aria-label="جستجو" class="me-[10px] flex size-8 items-center justify-center">
+            <img src="images/search.svg" alt="" width="28" height="28" loading="lazy" class="[filter:url(#to-brand)]" />
+          </button>
+        </form>
+        <p data-search-empty hidden role="status" class="mt-[65px] text-center text-lg leading-[34px] text-black lg:mt-[126px] lg:text-xl">با عرض پوزش مطلبی پیدا نشد. واژه دیگری را جست و جو نمایید.</p>
+      </div>
+    </div>
+    </header>
+
+    <main class="relative">
+      <section data-reveal="hero" data-banner-ratio="1600/760" data-banner-mobile-ratio="500" class="relative h-svh min-h-[560px] overflow-hidden bg-[#171717]">
+        <div class="hero-img absolute inset-0 overflow-hidden">
+          <div class="hero-img-in absolute inset-0 overflow-hidden">
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/project-list-mob.png" width="390" height="500" />
+              <img src="images/hero-desc-project.png" alt="نمای پروژه پارامیس البت گاردن" width="1600" height="760" loading="lazy" class="hero-cover absolute inset-0 size-full object-cover" />
+            </picture>
+          </div>
+          <div class="absolute inset-0 bg-linear-to-b from-black/65 via-black/20 to-black/45" aria-hidden="true"></div>
+        </div>
+        <div class="wrap relative max-lg:hidden">
+          <hr class="absolute inset-x-6 top-[111px] border-0 border-t border-white/70 min-[1448px]:inset-x-0" />
+          <nav aria-label="مسیر صفحه" data-reveal="right" data-delay="1300" class="absolute inset-x-6 top-[125px] text-[13px] text-white min-[1448px]:inset-x-0">
+            <ol class="flex items-center gap-x-2">
+              <li><a href="index.html" class="hover:text-leaf">خانه</a></li>
+              <li aria-hidden="true">|</li>
+              <li><a href="project-list.html" class="hover:text-leaf">پروژه ها</a></li>
+              <li aria-hidden="true">|</li>
+              <li aria-current="page">پارامیس البت گاردن</li>
+            </ol>
+          </nav>
+        </div>
+        <h1 class="absolute inset-x-0 bottom-[150px] text-center text-lg leading-9 text-white lg:text-xl"><span data-reveal="up" data-delay="1500" class="block">پارامیس البت گاردن</span></h1>
+        <div class="pointer-events-none absolute bottom-0 left-1/2 z-[3] h-[130px] w-px [clip-path:inset(0_-2px)]" aria-hidden="true">
+          <span class="absolute inset-0 bg-white/40"></span>
+          <span class="animate-scroll-line absolute -left-[0.5px] top-0 h-[60px] w-[2px] bg-white"></span>
+        </div>
+      </section>
+
+      <section class="pb-[48px] pt-[40px] lg:pb-[82px] lg:pt-[45px]">
+        <div class="relative">
+          <div id="pgal-swiper" class="swiper" aria-roledescription="carousel" aria-label="گالری تصاویر پروژه">
+            <div class="swiper-wrapper">
+          <div class="swiper-slide !w-[285px] md:!w-[min(58.4vw,934px)]">
+            <a href="images/proj1.png" data-fancybox="gallery" data-reveal="curtain" class="relative block aspect-[934/622] overflow-hidden max-md:aspect-[285/190]"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+              <img src="images/proj1.png" alt="نمای تراس پروژه پارامیس البت گاردن با صندلی‌های سفید" width="934" height="622" loading="lazy" class="curtain-media size-full object-cover" />
+            </a>
+          </div>
+          <div class="swiper-slide !w-[285px] md:!w-[min(58.4vw,934px)]">
+            <a href="images/proj2.png" data-fancybox="gallery" data-reveal="curtain" class="relative block aspect-[934/622] overflow-hidden max-md:aspect-[285/190]"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+              <img src="images/proj2.png" alt="فضای سایه‌دار روف گاردن پارامیس" width="934" height="622" loading="lazy" class="curtain-media size-full object-cover" />
+            </a>
+          </div>
+          <div class="swiper-slide !w-[285px] md:!w-[min(58.4vw,934px)]">
+            <a href="images/demo-proj.png" data-fancybox="gallery" data-reveal="curtain" class="relative block aspect-[934/622] overflow-hidden max-md:aspect-[285/190]"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+              <img src="images/demo-proj.png" alt="نمایی دیگر از روف گاردن پارامیس" width="934" height="622" loading="lazy" class="curtain-media size-full object-cover" />
+            </a>
+          </div>
+          <div class="swiper-slide !w-[285px] md:!w-[min(58.4vw,934px)]">
+            <a href="images/proj1.png" data-fancybox="gallery" data-reveal="curtain" class="relative block aspect-[934/622] overflow-hidden max-md:aspect-[285/190]"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+              <img src="images/proj1.png" alt="دکینگ روف گاردن پارامیس البت گاردن" width="934" height="622" loading="lazy" class="curtain-media size-full object-cover" />
+            </a>
+          </div>
+          <div class="swiper-slide !w-[285px] md:!w-[min(58.4vw,934px)]">
+            <a href="images/proj2.png" data-fancybox="gallery" data-reveal="curtain" class="relative block aspect-[934/622] overflow-hidden max-md:aspect-[285/190]"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+              <img src="images/proj2.png" alt="فضای نشیمن روف گاردن پارامیس" width="934" height="622" loading="lazy" class="curtain-media size-full object-cover" />
+            </a>
+          </div>
+            </div>
+          </div>
+          <button type="button" data-pgal-next aria-label="تصویر بعدی" class="absolute left-[7%] top-1/2 z-10 flex size-8 -translate-y-1/2 items-center justify-center md:left-[15%]">
+            <img src="images/left-vector.svg" alt="" width="8" height="13" loading="lazy" />
+          </button>
+          <button type="button" data-pgal-prev aria-label="تصویر قبلی" class="absolute right-[7%] top-1/2 z-10 flex size-8 -translate-y-1/2 items-center justify-center md:right-[15%]">
+            <img src="images/right-vector.svg" alt="" width="8" height="13" loading="lazy" />
+          </button>
+        </div>
+
+        <div class="wrap mt-[22px] lg:mt-[42px]">
+          <div class="max-md:pt-1">
+            <h2 data-reveal="right" class="text-base font-bold leading-8 text-black lg:text-sm">پارامیس البت گاردن</h2>
+            <dl class="mt-2 text-[15px] leading-8 text-[#444] lg:mt-1 lg:text-[13px] lg:leading-6">
+              <div><dt class="inline">کارفرما :</dt> <dd class="inline">مهندس محمد مهدی سعیدی</dd></div>
+              <div><dt class="inline">محل اجرا :</dt> <dd class="inline">تهران- باغ فردوس</dd></div>
+              <div><dt class="inline">نوع سازه :</dt> <dd class="inline">دکینگ آلومینیومی با رنگ دکورال و ضد لغزش</dd></div>
+              <div><dt class="inline">زمان اجرا :</dt> <dd class="inline">2023</dd></div>
+            </dl>
+            <h3 data-reveal="up" class="mt-3.5 text-base text-black lg:mt-3 lg:text-sm">توضیحات:</h3>
+            <div data-more data-reveal="up" data-delay="150" data-open="false" class="group/more relative mt-2">
+              <div class="relative overflow-hidden max-md:max-h-[148px] max-md:transition-[max-height] max-md:duration-500 max-md:group-data-[open=true]/more:max-h-[600px]">
+                <p class="text-justify text-[15px] leading-8 text-[#444] lg:text-[13px] lg:leading-6">پروژه پارامیس البت گاردن با طراحی معماری مدرن و نوآورانه در محله باغ فردوس تهران و با مساحت تقریبی 2000 واقع شده است. طراحی منحصر بفرد این بنا در میان فضای شهری تعریف تازه‌ای از فضای زندگی ارائه می‌دهد. این پروژه نمونه موفقی از اجرای سیستم دکینگ روف گاردن در قسمت‌های شرقی، غربی و جنوبی این سازه زیبا است.</p>
+                <p class="mt-1 text-justify text-[15px] leading-8 text-[#444] lg:text-[13px] lg:leading-6">روف گاردن این مجتمع با استفاده از سیستم دکینگ آلومینیومی با پوشش الکتروستاتیک اجرا شده است که زیبایی بصری فضای باز این مجموعه را دوچندان کرده است. از مهمترین ویژگی‌های سیستم دکینگ گروه ساختمانی شاهرخی نصب سریع و آسان و مقاومت بالا در برابر شرایط آب و هوایی است که می‌تواند تا حداقل 25 سال مقاومت کند.</p>
+                <span class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-linear-to-t from-white to-transparent transition-opacity duration-300 group-data-[open=true]/more:opacity-0 md:hidden" aria-hidden="true"></span>
+              </div>
+              <button type="button" data-more-toggle aria-expanded="false" class="mx-auto mt-1 flex flex-col items-center text-sm text-[#444] md:hidden">
+                <span data-more-label>مشاهده بیشتر</span>
+                <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform duration-300 group-data-[open=true]/more:rotate-180"><path d="m2 4.5 5 5 5-5" /></svg>
+              </button>
+            </div>
+          </div>
+
+          <a href="video/logo-full.mp4" data-fancybox data-reveal="curtain" aria-label="پخش ویدیوی پروژه" class="group/v relative mx-auto mt-8 block aspect-[1200/647] max-w-[1200px] overflow-hidden max-md:aspect-[345/338] lg:mt-9"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+            <img src="images/proj2.png" alt="ویدیوی معرفی پروژه پارامیس البت گاردن" width="1200" height="647" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-700 group-hover/v:scale-105" />
+            <span data-video-play class="absolute left-1/2 top-1/2 flex size-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center" aria-hidden="true">
+              <svg data-video-play-icon width="56" height="64" viewBox="0 0 56 64" fill="white"><path d="M52 29.7 8 2.4C5.3.7 2 2.6 2 5.8v52.4c0 3.2 3.3 5.1 6 3.4l44-27.3c2.5-1.6 2.5-5.1 0-6.6Z" /></svg>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section class="overflow-x-clip bg-[#171717] pb-[60px] pt-[60px] md:pb-[70px] md:pt-[85px]">
+        <div class="flex flex-col">
+          <div class="wrap [container-type:inline-size] max-md:order-2 max-md:mt-[60px]">
+            <h2 data-reveal="right" class="text-lg font-bold leading-6 text-white md:text-[22px]">پروژه های مرتبط</h2>
+            <div id="rp-swiper" class="swiper mt-[47px] !overflow-visible [clip-path:inset(-20px_0_-20px_-100vw)] max-md:!hidden" aria-label="پروژه های مرتبط">
+              <div class="swiper-wrapper">
+              <div class="swiper-slide !w-[378px]">
+                <a href="project-show.html" class="group/rp block">
+                  <span data-reveal="curtain" data-delay="0" class="relative block h-[269px] overflow-hidden rounded-lg"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span><img src="images/proj3.png" alt="پروژه دریاکنار" width="378" height="269" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] group-hover/rp:scale-110" /></span>
+                  <span data-reveal="up" data-delay="450" class="mt-3 block text-center text-base text-white transition-colors group-hover/rp:text-leaf">2022 دریاکنار</span>
+                </a>
+              </div>
+              <div class="swiper-slide !w-[378px]">
+                <a href="project-show.html" class="group/rp block">
+                  <span data-reveal="curtain" data-delay="150" class="relative block h-[269px] overflow-hidden rounded-lg"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span><img src="images/m5.png" alt="پروژه ایران مال" width="378" height="269" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] group-hover/rp:scale-110" /></span>
+                  <span data-reveal="up" data-delay="450" class="mt-3 block text-center text-base text-white transition-colors group-hover/rp:text-leaf">2017 ایران مال</span>
+                </a>
+              </div>
+              <div class="swiper-slide !w-[378px]">
+                <a href="project-show.html" class="group/rp block">
+                  <span data-reveal="curtain" data-delay="300" class="relative block h-[269px] overflow-hidden rounded-lg"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span><img src="images/m2.png" alt="پروژه باغ پارامیس" width="378" height="269" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] group-hover/rp:scale-110" /></span>
+                  <span data-reveal="up" data-delay="450" class="mt-3 block text-center text-base text-white transition-colors group-hover/rp:text-leaf">2023 باغ پارامیس</span>
+                </a>
+              </div>
+              <div class="swiper-slide !w-[378px]">
+                <a href="project-show.html" class="group/rp block">
+                  <span data-reveal="curtain" data-delay="0" class="relative block h-[269px] overflow-hidden rounded-lg"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span><img src="images/m3.png" alt="پروژه ایران مال" width="378" height="269" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] group-hover/rp:scale-110" /></span>
+                  <span data-reveal="up" data-delay="450" class="mt-3 block text-center text-base text-white transition-colors group-hover/rp:text-leaf">2017 ایران مال</span>
+                </a>
+              </div>
+              </div>
+            </div>
+            <ul id="proj-stack" class="mt-6 flex flex-col md:hidden" aria-label="پروژه های مرتبط">
+          <li data-stack-item data-open="false" class="group/ps relative -mt-3 overflow-hidden rounded-t-2xl first:mt-0 bg-[#e7e7e7]">
+            <button type="button" data-stack-toggle aria-expanded="false" class="absolute inset-x-0 top-0 z-[2] flex h-[46px] items-start justify-between px-[14px] pt-2 text-[15px] text-[#707070] transition-colors group-data-[open=true]/ps:text-white">
+              <span>ایران مال</span>
+              <span>2017</span>
+            </button>
+            <div class="grid grid-rows-[46px] transition-[grid-template-rows] duration-500 group-data-[open=true]/ps:grid-rows-[614px]">
+              <div class="relative min-h-0 overflow-hidden">
+                <img src="images/m5.png" alt="پروژه ایران مال" width="1600" height="758" loading="lazy" class="h-[614px] w-full object-cover opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" />
+                <div class="absolute inset-0 bg-black/35 opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" aria-hidden="true"></div>
+                <a href="project-show.html" class="absolute bottom-[29px] right-[14px] flex items-center gap-2 text-[15px] text-white opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100">
+                  مشاهده
+                  <img src="images/left-vector.svg" alt="" width="8" height="13" loading="lazy" />
+                </a>
+              </div>
+            </div>
+          </li>
+          <li data-stack-item data-open="false" class="group/ps relative -mt-3 overflow-hidden rounded-t-2xl first:mt-0 bg-[#d1d1d1]">
+            <button type="button" data-stack-toggle aria-expanded="false" class="absolute inset-x-0 top-0 z-[2] flex h-[46px] items-start justify-between px-[14px] pt-2 text-[15px] text-[#707070] transition-colors group-data-[open=true]/ps:text-white">
+              <span>باغ پارامیس</span>
+              <span>2023</span>
+            </button>
+            <div class="grid grid-rows-[46px] transition-[grid-template-rows] duration-500 group-data-[open=true]/ps:grid-rows-[614px]">
+              <div class="relative min-h-0 overflow-hidden">
+                <img src="images/m2.png" alt="پروژه باغ پارامیس" width="1600" height="758" loading="lazy" class="h-[614px] w-full object-cover opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" />
+                <div class="absolute inset-0 bg-black/35 opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" aria-hidden="true"></div>
+                <a href="project-show.html" class="absolute bottom-[29px] right-[14px] flex items-center gap-2 text-[15px] text-white opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100">
+                  مشاهده
+                  <img src="images/left-vector.svg" alt="" width="8" height="13" loading="lazy" />
+                </a>
+              </div>
+            </div>
+          </li>
+          <li data-stack-item data-open="false" class="group/ps relative -mt-3 overflow-hidden rounded-t-2xl first:mt-0 bg-[#b0b0b0]">
+            <button type="button" data-stack-toggle aria-expanded="false" class="absolute inset-x-0 top-0 z-[2] flex h-[46px] items-start justify-between px-[14px] pt-2 text-[15px] text-[#707070] transition-colors group-data-[open=true]/ps:text-white">
+              <span>دریاکنار</span>
+              <span>2022</span>
+            </button>
+            <div class="grid grid-rows-[46px] transition-[grid-template-rows] duration-500 group-data-[open=true]/ps:grid-rows-[614px]">
+              <div class="relative min-h-0 overflow-hidden">
+                <img src="images/proj3.png" alt="پروژه دریاکنار" width="1600" height="758" loading="lazy" class="h-[614px] w-full object-cover opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" />
+                <div class="absolute inset-0 bg-black/35 opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" aria-hidden="true"></div>
+                <a href="project-show.html" class="absolute bottom-[29px] right-[14px] flex items-center gap-2 text-[15px] text-white opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100">
+                  مشاهده
+                  <img src="images/left-vector.svg" alt="" width="8" height="13" loading="lazy" />
+                </a>
+              </div>
+            </div>
+          </li>
+          <li data-stack-item data-open="true" class="group/ps relative -mt-3 overflow-hidden rounded-t-2xl first:mt-0 bg-[#807f7a]">
+            <button type="button" data-stack-toggle aria-expanded="true" class="absolute inset-x-0 top-0 z-[2] flex h-[46px] items-start justify-between px-[14px] pt-2 text-[15px] text-[#707070] transition-colors group-data-[open=true]/ps:text-white">
+              <span>مجتمع تجاری احسان</span>
+              <span>2022</span>
+            </button>
+            <div class="grid grid-rows-[46px] transition-[grid-template-rows] duration-500 group-data-[open=true]/ps:grid-rows-[614px]">
+              <div class="relative min-h-0 overflow-hidden">
+                <img src="images/proj2.png" alt="پروژه مجتمع تجاری احسان" width="1600" height="758" loading="lazy" class="h-[614px] w-full object-cover opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" />
+                <div class="absolute inset-0 bg-black/35 opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" aria-hidden="true"></div>
+                <a href="project-show.html" class="absolute bottom-[29px] right-[14px] flex items-center gap-2 text-[15px] text-white opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100">
+                  مشاهده
+                  <img src="images/left-vector.svg" alt="" width="8" height="13" loading="lazy" />
+                </a>
+              </div>
+            </div>
+          </li>
+            </ul>
+          </div>
+
+          <div class="wrap [container-type:inline-size] max-md:order-1 md:mt-[120px]">
+            <h2 data-reveal="right" class="text-lg font-bold leading-6 text-white md:text-[22px]">محصولات مرتبط</h2>
+            <div id="rel-swiper" class="swiper mt-6 md:mt-[46px] md:!overflow-visible md:[clip-path:inset(-20px_0_-20px_-100vw)]" aria-label="محصولات مرتبط">
+              <div class="swiper-wrapper">
+              <div class="swiper-slide !w-[290px] md:!w-[calc((100cqw-24px)/3)]">
+                <a href="product-show.html" class="group/p block">
+                  <span data-reveal="curtain" data-delay="0" class="relative block aspect-square overflow-hidden rounded-2xl bg-white"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                    <img src="images/p1.png" alt="پرگولا لیلا" width="461" height="461" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0" />
+                    <img src="images/p1-hover.png" alt="" aria-hidden="true" width="461" height="461" loading="lazy" class="absolute inset-0 size-full scale-105 object-cover opacity-0 transition-[opacity,scale] duration-500 group-hover/p:scale-100 group-hover/p:opacity-100" />
+                  </span>
+                  <span data-reveal="up" data-delay="450" class="mt-3.5 block text-center text-sm text-[#b3b3b3] transition-colors group-hover/p:text-white">لیلا</span>
+                </a>
+              </div>
+              <div class="swiper-slide !w-[290px] md:!w-[calc((100cqw-24px)/3)]">
+                <a href="product-show.html" class="group/p block">
+                  <span data-reveal="curtain" data-delay="150" class="relative block aspect-square overflow-hidden rounded-2xl bg-white"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                    <img src="images/p4.png" alt="پرگولا کالی" width="461" height="461" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0" />
+                    <img src="images/p4-hover.png" alt="" aria-hidden="true" width="461" height="461" loading="lazy" class="absolute inset-0 size-full scale-105 object-cover opacity-0 transition-[opacity,scale] duration-500 group-hover/p:scale-100 group-hover/p:opacity-100" />
+                  </span>
+                  <span data-reveal="up" data-delay="450" class="mt-3.5 block text-center text-sm text-[#b3b3b3] transition-colors group-hover/p:text-white">کالی</span>
+                </a>
+              </div>
+              <div class="swiper-slide !w-[290px] md:!w-[calc((100cqw-24px)/3)]">
+                <a href="product-show.html" class="group/p block">
+                  <span data-reveal="curtain" data-delay="300" class="relative block aspect-square overflow-hidden rounded-2xl bg-white"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                    <img src="images/p2.png" alt="پرگولا ریو" width="461" height="461" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0" />
+                    <img src="images/p2-hover.png" alt="" aria-hidden="true" width="461" height="461" loading="lazy" class="absolute inset-0 size-full scale-105 object-cover opacity-0 transition-[opacity,scale] duration-500 group-hover/p:scale-100 group-hover/p:opacity-100" />
+                  </span>
+                  <span data-reveal="up" data-delay="450" class="mt-3.5 block text-center text-sm text-[#b3b3b3] transition-colors group-hover/p:text-white">ریو</span>
+                </a>
+              </div>
+              <div class="swiper-slide !w-[290px] md:!w-[calc((100cqw-24px)/3)]">
+                <a href="product-show.html" class="group/p block">
+                  <span data-reveal="curtain" data-delay="0" class="relative block aspect-square overflow-hidden rounded-2xl bg-white"><span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                    <img src="images/p3.png" alt="پرگولا اولیور" width="461" height="461" loading="lazy" class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0" />
+                    <img src="images/p3-hover.png" alt="" aria-hidden="true" width="461" height="461" loading="lazy" class="absolute inset-0 size-full scale-105 object-cover opacity-0 transition-[opacity,scale] duration-500 group-hover/p:scale-100 group-hover/p:opacity-100" />
+                  </span>
+                  <span data-reveal="up" data-delay="450" class="mt-3.5 block text-center text-sm text-[#b3b3b3] transition-colors group-hover/p:text-white">اولیور</span>
+                </a>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#171717] text-white">
+      <div class="wrap">
+        <div class="md:flex md:h-[98px] md:items-center md:border-b md:border-white md:pt-1">
+          <a href="index.html" data-reveal="right" aria-label="شاهرخی" class="max-md:flex max-md:justify-center max-md:border-b max-md:border-white max-md:py-[22px]">
+            <img src="images/logo-footer.svg" alt="لوگوی گروه ساختمانی شاهرخی" width="94" height="94" loading="lazy" class="size-[94px]" />
+          </a>
+          <div class="max-md:flex max-md:flex-col max-md:items-center max-md:gap-8 max-md:border-b max-md:border-white max-md:py-[30px] md:contents">
+            <address data-reveal="right" data-delay="150" class="flex items-center gap-2 text-sm not-italic max-md:flex-col max-md:text-center md:me-auto md:ms-3 md:text-base">
+              <img src="images/location.svg" alt="" width="24" height="24" loading="lazy" />
+              تهران، تهرانپارس، فلکه اول، خیابان امیری طائمه، پلاک 109
+            </address>
+            <div data-reveal="left" data-delay="150" class="flex items-center gap-6 max-md:flex-col max-md:gap-8">
+              <a href="tel:02177732000" class="flex items-center gap-2 text-sm max-md:flex-col max-md:text-base max-md:font-medium md:text-base" dir="ltr">
+                <img src="images/cal.svg" alt="" width="24" height="24" loading="lazy" />
+                ۰۲۱ ۷۷۷۳۲۰۰۰
+              </a>
+              <div class="flex items-center gap-6 max-md:gap-12">
+                <a href="#" target="_blank" rel="noopener" aria-label="اینستاگرام"><img src="images/instagram.svg" alt="اینستاگرام شاهرخی" width="24" height="24" loading="lazy" /></a>
+                <a href="#" target="_blank" rel="noopener" aria-label="لینکدین"><img src="images/linkidin.svg" alt="لینکدین شاهرخی" width="29" height="24" loading="lazy" /></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-3 text-[13px] max-md:h-[62px] md:h-[85px]">
+          <span>طراحی سایت و بهینه‌سازی سایت</span>
+          <a href="#" target="_blank" rel="noopener" aria-label="نماسایت"><img src="images/nama-site.svg" alt="نماسایت" width="78" height="32" loading="lazy" class="h-8 w-auto" /></a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="contact-float" data-reveal="left" data-delay="900" class="group/float fixed bottom-4 left-5 z-40 md:bottom-9 md:left-[max(24px,calc((100vw-var(--sbw,0px)-1400px)/2))]" data-open="false">
+      <div class="flex h-[38px] items-center rounded-full bg-leaf pe-[18px] ps-[15px] text-white transition-colors duration-500 group-data-[open=true]/float:bg-pill group-data-[open=true]/float:ps-[25px]">
+        <button type="button" data-float-toggle aria-expanded="false" aria-label="باز و بسته کردن راه‌های ارتباطی" class="flex h-full items-center pe-2.5">
+          <img src="images/right-vector.svg" alt="" width="8" height="13" loading="lazy" class="transition-transform duration-500 group-data-[open=true]/float:rotate-180" />
+        </button>
+        <div class="flex max-w-0 items-center gap-[27px] overflow-hidden opacity-0 transition-all duration-500 group-data-[open=true]/float:max-w-[200px] group-data-[open=true]/float:pe-[11px] group-data-[open=true]/float:opacity-100">
+          <a href="tel:02177737000" aria-label="تماس تلفنی" class="shrink-0">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2ZM14 3a7 7 0 0 1 7 7h-2a5 5 0 0 0-5-5V3Zm0 4a3 3 0 0 1 3 3h-2a1 1 0 0 0-1-1V7Z"/></svg>
+          </a>
+          <a href="#" target="_blank" rel="noopener" aria-label="واتساپ" class="shrink-0"><img src="images/ri_whatsapp-fill.svg" alt="واتساپ" width="22" height="22" loading="lazy" class="size-[22px]" /></a>
+          <a href="#" target="_blank" rel="noopener" aria-label="تلگرام" class="shrink-0"><img src="images/ic_round-telegram.svg" alt="تلگرام" width="22" height="22" loading="lazy" class="size-[22px]" /></a>
+        </div>
+        <button type="button" data-float-toggle aria-expanded="false" aria-label="ارتباط با ما؛ باز و بسته کردن راه‌های ارتباطی" class="flex items-center gap-2.5 text-sm">
+          <span class="whitespace-nowrap">ارتباط با ما</span>
+          <img src="images/icon-chat.svg" alt="" width="22" height="22" loading="lazy" class="size-[22px]" />
+        </button>
+      </div>
+    </div>
+
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/jquery.fancybox.min.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/project-show.js"></script>
+  </body>
+</html>
