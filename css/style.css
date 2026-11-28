@@ -7751,6 +7751,6 @@ dd p {
         @media only screen and (max-width:768px){
             .show-tag-pro  .box{
                 right: -100px !important;
-                top: 50px !important;
+                top: -50px !important;
             }
         }
