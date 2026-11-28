@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <basis core="print" datamembername="db.list">
+    <face>
+      <title>
+        [##cms.seo.title|db.list.title##]
+      </title>
+      <meta name="description" content="[##cms.seo.description|db.list.description##]" />
+    </face>
+  </basis>
+  <link rel="canonical" href="http://[##cms.request.full-url##]" />
+  <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    document.documentElement.classList.add("js")
+  </script>
+  <link href="css/swiper-bundle.min.css" rel="stylesheet" />
+  <link href="css/jquery.fancybox.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/effects.css" rel="stylesheet" />
+</head>
+
+<basis core="dbsource" source="basiscore" name="db" lid="1" request="seo">
+  <member name="list" type="list" request="product" id="[##cms.query.id##]" />
+</basis>
+
+<basis core="dbsource" source="basiscore" mid="20" name="db" lid="1" usedforid="[##cms.query.id##]">
+  <member name="view-product" type="view" />
+
+  <member name="navigation" type="tree" request="navigationcat" />
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="[##cms.query.id##]" sourcemid="20">
+  <member name="gallery" type="list" format="4" />
+</basis>
+
+
+<basis core="dbsource" source="basiscore" mid="20" name="db" lid="1" usedforid="[##cms.query.id##]">
+  <member name="projinfo" type="list"></member>
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="[##cms.query.id##]" sourcemid="20">
+  <member name="tagdesc" type="list" format="4" postsql="select * from [db.tagdesc] where ord=1003" />
+</basis>
+
+
+
+
+
+<basis core="dbsource" source="basiscore" mid="20" name="db" lid="1" usedforid="[##cms.query.id##]">
+  <member name="relpro" link="product.bc" type="list" blgid="18" typeid="159" size="500x500" />
+  <member name="relprj" link="project.bc" type="list" blgid="1527" propertyid="61028"  typeid="159" />
+
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="[##cms.query.id##]" sourcemid="20">
+  <member name="video" type="list" format="3" />
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="[##cms.query.id##]" sourcemid="20">
+  <member name="catalog" type="list" format="pdf" />
+</basis>
+<body class="bg-white font-yekan text-ink">
+
+  <basis core="call" file="header1.inc"></basis>
+
+  <main>
+    <section class="overflow-x-clip pb-[44px] pt-[84px] lg:pb-[56px] lg:pt-[142px]">
+      <div class="wrap">
+        <nav aria-label="مسیر صفحه" class="text-[12px] leading-5 text-[#7b79b0]">
+          <ol class="flex flex-wrap items-center gap-x-2 paging-ol">
+            <li><a href="/" class="transition-colors hover:text-leaf">خانه</a></li>
+            <li aria-hidden="true">|</li>
+            <basis core="print" datamembername="db.navigation">
+              <face filter="parentcatid <> 221107">
+                <li><a href="/@link" class="transition-colors hover:text-leaf">@title</a></li>
+                <li aria-hidden="true">|</li>
+              </face>
+            </basis>
+          </ol>
+        </nav>
+        <hr class="mt-2.5 border-0 border-t border-[#777]" />
+
+        <div class="mt-4 grid grid-cols-1 gap-x-[31px] lg:mt-[17px] lg:grid-cols-[49.3%_1fr]">
+          <div class="flex flex-row-reverse items-center justify-between max-lg:order-1 max-lg:pt-3 lg:contents">
+            <button type="button" data-share aria-label="اشتراک‌گذاری"
+              class="z-10 flex size-6 items-center justify-center text-black lg:col-start-2 lg:row-start-1 lg:self-start lg:justify-self-end lg:mt-1.5">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18 16.1c-.8 0-1.5.3-2 .8l-7.1-4.2c.1-.2.1-.5.1-.7s0-.5-.1-.7L16 7.2c.5.5 1.2.8 2 .8 1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3c0 .2 0 .5.1.7L8 9.8C7.5 9.3 6.8 9 6 9c-1.7 0-3 1.3-3 3s1.3 3 3 3c.8 0 1.5-.3 2-.8l7.1 4.2c-.1.2-.1.4-.1.6 0 1.6 1.3 2.9 2.9 2.9 1.6 0 2.9-1.3 2.9-2.9 0-1.6-1.2-2.9-2.8-2.9Z" />
+              </svg>
+            </button>
+            <basis core="print" datamembername="db.relpro">
+              <face filter="rownumber=1">
+                <a href="/@link" aria-label="محصول بعدی"
+                  class="z-10 flex h-6 items-center text-black lg:col-start-1 lg:row-start-1 lg:self-start lg:justify-self-start">
+                  <svg width="26" height="16" viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:scaleX(-1)">
+                    <path d="m8 2-6 6 6 6M15 2l-6 6 6 6M22 2l-6 6 6 6" /></svg>
+                </a>
+              </face>
+            </basis>
+
+          </div>
+
+          <div class="relative mt-4 [container-type:inline-size] max-lg:order-3 lg:col-start-2 lg:row-start-1 lg:mt-0">
+            <div id="gal-swiper" class="swiper lg:!overflow-visible lg:[clip-path:inset(-20px_0_-20px_-100vw)]"
+              aria-roledescription="carousel" aria-label="گالری تصاویر محصول">
+              <div class="swiper-wrapper">
+                <basis core="print" datamembername="db.gallery">
+                  <face filter="ord=1001">
+                    <div class="swiper-slide !w-full lg:!w-[calc(100cqw-39px)]">
+                      <a href="/@largeimg" data-fancybox="gallery" class="block aspect-square  bg-white">
+                        <img src="/@largeimg" alt=" @name" width="658" height="658" loading="lazy"
+                          class="size-full object-contain p-6" />
+                      </a>
+                    </div>
+                  </face>
+                </basis>
+                <basis core="print" datamembername="db.gallery">
+                  <face filter="ord=1000">
+                    <div class="swiper-slide !w-full lg:!w-[calc(100cqw-39px)]">
+                      <a href="/@largeimg" data-fancybox="gallery" class="block aspect-square  bg-white">
+                        <img src="/@largeimg" alt="@name" width="658" height="658" loading="lazy"
+                          class="size-full object-cover" />
+                      </a>
+                    </div>
+                  </face>
+                </basis>
+
+
+              </div>
+            </div>
+            <div class="mt-5 flex items-center justify-center gap-2 lg:-mb-1 lg:me-[39px]" role="group"
+              aria-label="انتخاب تصویر">
+              <basis core="print" datamembername="db.gallery">
+                <face filter="ord=1001">
+                  <button type="button" data-gal-dot="0" data-active="true" aria-label="تصویر 1"
+                    class="h-2 w-2 rounded-full bg-[#dcdcdc] transition-all data-[active=true]:w-[34px] data-[active=true]:bg-[#7b79b0]"></button>
+                </face>
+              </basis>
+              <basis core="print" datamembername="db.gallery">
+                <face filter="ord=1000">
+                  <button type="button" data-gal-dot="@rownumber" data-active="false" aria-label="تصویر 2"
+                    class="h-2 w-2 rounded-full bg-[#dcdcdc] transition-all data-[active=true]:w-[34px] data-[active=true]:bg-[#7b79b0]"></button>
+                </face>
+              </basis>
+            </div>
+          </div>
+
+          <div class="max-lg:order-4 lg:col-start-1 lg:row-start-1 lg:pt-[79px]">
+            <basis core="view" datamembername="db.view-product">
+              <face filter="typeid=150">
+                <h1 data-reveal="right"
+                  class="mt-6 text-base font-bold leading-8 text-black lg:mt-0 lg:text-2xl lg:leading-10"> @answer</h1>
+              </face>
+            </basis>
+            <basis core="view" datamembername="db.view-product">
+              <face filter="typeid=144">
+                <p data-reveal="right" data-delay="150"
+                  class="mt-3 text-justify text-[13px] leading-6 text-[#333] lg:mt-3.5 lg:text-sm">
+                  @answer
+
+                </p>
+              </face>
+            </basis>
+            <div class="mt-5 border-t border-[#cfcfcf] lg:mt-[22px]">
+              <div data-acc data-open="false" class="group/acc border-b border-[#cfcfcf]">
+                <button type="button" data-acc-toggle aria-expanded="false"
+                  class="flex h-10 w-full items-center justify-between text-sm text-[#707070] lg:h-[47px]">
+                  اطلاعات
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                    class="transition-transform duration-300 group-data-[open=true]/acc:rotate-180">
+                    <path d="m2 4.5 5 5 5-5" /></svg>
+                </button>
+                <div
+                  class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 group-data-[open=true]/acc:grid-rows-[1fr]">
+                  <ul class="min-h-0 overflow-hidden ps-4 text-sm leading-7 text-[#707070]">
+                    <basis core="view" datamembername="db.view-product">
+                      <face filter="typeid not in (150,159,160,161,162,144) and question not in ('مشخصات','ویژگی ها')">
+                        <li class="py-1">@question : @answer</li>
+
+                      </face>
+                    </basis>
+                  </ul>
+                </div>
+              </div>
+              <div data-acc data-open="false" class="group/acc border-b border-[#cfcfcf]">
+                <button type="button" data-acc-toggle aria-expanded="false"
+                  class="flex h-10 w-full items-center justify-between text-sm text-[#707070] lg:h-[47px]">
+                  ویژگی ها
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                    class="transition-transform duration-300 group-data-[open=true]/acc:rotate-180">
+                    <path d="m2 4.5 5 5 5-5" /></svg>
+                </button>
+                <div
+                  class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 group-data-[open=true]/acc:grid-rows-[1fr]">
+                  <ul class="min-h-0 overflow-hidden ps-4 text-sm leading-7 text-[#707070]">
+                    <basis core="view" datamembername="db.view-product">
+                      <face filter="question ='ویژگی ها'">
+
+
+                        <li class="py-1">@answer</li>
+                      </face>
+                    </basis>
+                  </ul>
+                </div>
+              </div>
+              <div data-acc data-open="false" class="group/acc border-b border-[#cfcfcf]">
+                <button type="button" data-acc-toggle aria-expanded="false"
+                  class="flex h-10 w-full items-center justify-between text-sm text-[#707070] lg:h-[47px]">
+                  مشخصات
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                    class="transition-transform duration-300 group-data-[open=true]/acc:rotate-180">
+                    <path d="m2 4.5 5 5 5-5" /></svg>
+                </button>
+                <div
+                  class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 group-data-[open=true]/acc:grid-rows-[1fr]">
+                  <ul class="min-h-0 overflow-hidden ps-4 text-sm leading-7 text-[#707070]">
+                    <basis core="view" datamembername="db.view-product">
+                      <face filter="question ='مشخصات'">
+                        <li class="py-1">@answer</li>
+                      </face>
+                    </basis>
+
+                  </ul>
+                </div>
+              </div>
+
+            </div>
+
+                  <basis core="print" datamembername="db.gallery">
+                    <layout>
+                      
+            <h2 data-reveal="right" class="mt-8 text-base font-bold text-black lg:mt-[50px]">کالیته رنگی</h2>
+            <div class="relative mt-4 lg:mt-[22px] lg:px-[30px] max-lg:-mx-5">
+              <button type="button" data-sw-next aria-label="رنگ بعدی"
+                class="absolute end-0 top-1/2 z-10 hidden size-6 -translate-y-1/2 items-center justify-center text-black lg:flex">
+                <img src="images/left-vector.svg" alt="" width="8" height="13" loading="lazy"
+                  class="[filter:url(#to-ink)]" />
+              </button>
+              <button type="button" data-sw-prev aria-label="رنگ قبلی"
+                class="absolute start-0 top-1/2 z-10 hidden size-6 -translate-y-1/2 items-center justify-center text-black lg:flex">
+                <img src="images/right-vector.svg" alt="" width="8" height="13" loading="lazy"
+                  class="[filter:url(#to-ink)]" />
+              </button>
+              <div id="sw-swiper" class="swiper">
+                <div class="swiper-wrapper">
+
+                  @child
+</div>
+              </div>
+            </div>
+                    </layout>
+                    <face filter="ord=1002">
+                      <div class="swiper-slide !w-[80px] lg:!w-[89px]">
+                        <a href="/@largeimg" data-fancybox="colors" class="block">
+                          <img src="/@largeimg" alt="@name" width="89" height="89" loading="lazy"
+                            class="size-full object-cover" /></a>
+                      </div>
+                    </face>
+                  </basis>
+
+
+
+                
+            <div class="mt-4 flex gap-3 lg:mt-[18px]">
+
+              <basis core="print" datamembername="db.video">
+                <face>
+ <a href="/@largeimg" data-fancybox data-type="html5video" data-caption=" @name"
+                class="flex h-[39px] items-center rounded-full bg-[#efefef] px-[35px] text-sm text-black transition-colors hover:bg-leaf hover:text-white">مشاهده
+                ویدیو</a>
+                </face>
+              </basis>
+             <basis core="print" datamembername="db.catalog">
+                <face>
+              <a href="/@largeimg"
+                class="flex h-[39px] items-center rounded-full bg-[#efefef] px-[35px] text-sm text-black transition-colors hover:bg-leaf hover:text-white">دانلود
+                کاتالوگ</a>
+                </face>
+                </basis>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+      <basis core="print" datamembername="db.tagdesc">
+        <layout>
+    <section id="showcase" data-product-showcase
+      class="relative h-[672px] overflow-hidden bg-brand md:h-[740px]  show-tag-pro  desktop-slider">
+
+
+      @child
+    </section>
+        </layout>
+        <face filter="ord=1003">
+          <div class="rrr@Table2ID">
+
+            <img src="/@largeimg" alt="@name" width="1600" height="678"  data-parallax data-id="1"
+              id="image@Table2ID" data-rownumber="@rownumber" value="@table2id"
+              class=" inset-x-0 -top-[15%]  w-full object-cover" />
+
+          </div>
+        </face>
+      </basis>
+
+
+
+
+
+    <section class="overflow-x-clip bg-[#171717] pb-[60px] pt-[60px] md:pb-[70px] md:pt-[120px]">
+
+      <basis core="print" datamembername="db.relpro">
+        <layout>
+          <div class="wrap [container-type:inline-size]">
+            <h2 data-reveal="right" class="text-lg font-bold leading-6 text-white md:text-[22px] md:font-medium">محصولات
+              مرتبط</h2>
+            <div id="rel-swiper"
+              class="swiper mt-6 md:mt-[46px] md:!overflow-visible md:[clip-path:inset(-20px_0_-20px_-100vw)]"
+              aria-label="محصولات مرتبط">
+              <div class="swiper-wrapper">
+
+                @child
+              </div>
+            </div>
+          </div>
+        </layout>
+        <face>
+
+
+          <div class="swiper-slide !w-[290px] md:!w-[calc((100cqw-24px)/3)]">
+            <a href="/@link" class="group/p block">
+              <span data-reveal="curtain" data-delay="0"
+                class="relative block aspect-square overflow-hidden rounded-2xl bg-white"><span class="curtains"
+                  aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span
+                    class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row"
+                    style="top:25.0%;--i:2"><i></i></span><span class="curtain-row"
+                    style="top:37.5%;--i:3"><i></i></span><span class="curtain-row"
+                    style="top:50.0%;--i:4"><i></i></span><span class="curtain-row"
+                    style="top:62.5%;--i:5"><i></i></span><span class="curtain-row"
+                    style="top:75.0%;--i:6"><i></i></span><span class="curtain-row"
+                    style="top:87.5%;--i:7"><i></i></span></span>
+                <img src="/@type_159" alt="@title" width="461" height="461" loading="lazy"
+                  class="curtain-media absolute inset-0 size-full object-contain transition-opacity duration-500 group-hover/p:opacity-0" />
+                <img src="/@00500x00500prp" alt="@title" aria-hidden="true" width="461" height="461" loading="lazy"
+                  class="absolute inset-0 size-full scale-105 object-cover opacity-0 transition-[opacity,scale] duration-500 group-hover/p:scale-100 group-hover/p:opacity-100" />
+              </span>
+              <span data-reveal="up" data-delay="450"
+                class="mt-3.5 block text-center text-sm text-[#b3b3b3] transition-colors group-hover/p:text-white">@title</span>
+            </a>
+          </div>
+        </face>
+      </basis>
+
+
+
+      <basis core="print" datamembername="db.relprj">
+        <layout>
+          <div class="wrap mt-[60px] [container-type:inline-size] md:mt-[120px]">
+            <h2 data-reveal="right" class="text-lg font-bold leading-6 text-white md:text-[22px] md:font-medium">پروژه
+              های
+              مرتبط</h2>
+            <div id="rp-swiper"
+              class="swiper mt-[47px] !overflow-visible [clip-path:inset(-20px_0_-20px_-100vw)] max-md:!hidden"
+              aria-label="پروژه های مرتبط">
+              <div class="swiper-wrapper">
+
+                @child
+              </div>
+            </div>
+        </layout>
+        <face>
+          <div class="swiper-slide !w-[378px]">
+            <a href="/@link" class="group/rp block">
+              <span data-reveal="curtain" data-delay="0"
+                class="relative block h-[269px] overflow-hidden rounded-lg"><span class="curtains"
+                  aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span
+                    class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row"
+                    style="top:25.0%;--i:2"><i></i></span><span class="curtain-row"
+                    style="top:37.5%;--i:3"><i></i></span><span class="curtain-row"
+                    style="top:50.0%;--i:4"><i></i></span><span class="curtain-row"
+                    style="top:62.5%;--i:5"><i></i></span><span class="curtain-row"
+                    style="top:75.0%;--i:6"><i></i></span><span class="curtain-row"
+                    style="top:87.5%;--i:7"><i></i></span></span>
+                    <img src="/@type_159" alt="@title"
+                  width="378" height="269" loading="lazy"
+                  class="curtain-media size-full object-cover transition-transform duration-[900ms] group-hover/rp:scale-110" /></span>
+              <span data-reveal="up" data-delay="450"
+                class="mt-3 block text-center text-base text-white transition-colors group-hover/rp:text-leaf">@prp_61028
+                @title</span>
+            </a>
+          </div>
+        </face>
+      </basis>
+
+
+
+      <ul id="proj-stack" class="mt-6 flex flex-col md:hidden" aria-label="پروژه های مرتبط">
+      
+         <basis core="print" datamembername="db.relprj">
+            <face filter="rownumber>1">
+        <li data-stack-item data-open="false"
+          class="group/ps relative -mt-3 overflow-hidden rounded-t-2xl first:mt-0 bg-[#e7e7e7]">
+          <button type="button" data-stack-toggle aria-expanded="false"
+            class="absolute inset-x-0 top-0 z-[2] flex h-[46px] items-start justify-between px-[14px] pt-2 text-[15px] text-[#707070] transition-colors group-data-[open=true]/ps:text-white">
+            <span>@title</span>
+            <span>@prp_61028</span>
+          </button>
+          <div
+            class="grid grid-rows-[46px] transition-[grid-template-rows] duration-500 group-data-[open=true]/ps:grid-rows-[614px]">
+            <div class="relative min-h-0 overflow-hidden">
+              <img src="/@type_159" alt="@title" width="1600" height="758" loading="lazy"
+                class="h-[614px] w-full object-cover opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" />
+              <div
+                class="absolute inset-0 bg-black/35 opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100"
+                aria-hidden="true"></div>
+              <a href="/@link"
+                class="absolute bottom-[29px] right-[14px] flex items-center gap-2 text-[15px] text-white opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100">
+                مشاهده
+                <img src="images/left-vector.svg" alt="@title" width="8" height="13" loading="lazy" />
+              </a>
+            </div>
+          </div>
+        </li>
+   </face>
+   </basis>
+           <basis core="print" datamembername="db.relprj">
+            <face filter="rownumber=1">
+   <li data-stack-item data-open="true"
+          class="group/ps relative -mt-3 overflow-hidden rounded-t-2xl first:mt-0 bg-[#807f7a]">
+          <button type="button" data-stack-toggle aria-expanded="true"
+            class="absolute inset-x-0 top-0 z-[2] flex h-[46px] items-start justify-between px-[14px] pt-2 text-[15px] text-[#707070] transition-colors group-data-[open=true]/ps:text-white">
+            <span>@title</span>
+            <span>@prp_61028</span>
+          </button>
+          <div
+            class="grid grid-rows-[46px] transition-[grid-template-rows] duration-500 group-data-[open=true]/ps:grid-rows-[614px]">
+            <div class="relative min-h-0 overflow-hidden">
+              <img src="/@type_159" alt="@title" width="1600" height="758" loading="lazy"
+                class="h-[614px] w-full object-cover opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100" />
+              <div
+                class="absolute inset-0 bg-black/35 opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100"
+                aria-hidden="true"></div>
+              <a href="/@link"
+                class="absolute bottom-[29px] right-[14px] flex items-center gap-2 text-[15px] text-white opacity-0 transition-opacity duration-500 group-data-[open=true]/ps:opacity-100">
+                مشاهده
+                <img src="images/left-vector.svg" alt="@title" width="8" height="13" loading="lazy" />
+              </a>
+            </div>
+          </div>
+        </li>
+            </face>
+           </basis>
+     
+      </ul>
+      </div>
+    </section>
+
+    <dialog id="share-dialog" aria-labelledby="share-title"
+      class="m-auto w-[calc(100%-32px)] max-w-[420px] rounded-xl border border-white/30 bg-[#171717] p-6 text-white backdrop:bg-black/70">
+      <div class="mb-5 flex items-center justify-between">
+        <h2 id="share-title" class="text-base">اشتراک‌گذاری محصول</h2>
+        <button type="button" data-share-close class="p-1"><img src="images/close.svg" alt="بستن پنجره اشتراک‌گذاری"
+            width="17" height="17" loading="lazy" /></button>
+      </div>
+      <ul class="grid grid-cols-3 gap-3 text-center text-xs">
+        <li><a data-share-link="telegram" href="https://t.me/share/url?url=[##cms.request.full-url##]" target="_blank" rel="noopener"
+            class="flex flex-col items-center gap-2 rounded-lg border border-white/20 py-4 transition-colors hover:border-white"><img
+              src="images/ic_round-telegram.svg" alt="تلگرام" width="24" height="24" loading="lazy" />تلگرام</a></li>
+        <li><a data-share-link="whatsapp" href="https://api.whatsapp.com/send?text=[##cms.request.full-url##]" target="_blank" rel="noopener"
+            class="flex flex-col items-center gap-2 rounded-lg border border-white/20 py-4 transition-colors hover:border-white"><img
+              src="images/ri_whatsapp-fill.svg" alt="واتساپ" width="24" height="24" loading="lazy" />واتساپ</a></li>
+        <li><a data-share-link="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=[##cms.request.full-url##]" target="_blank"
+            rel="noopener"
+            class="flex flex-col items-center gap-2 rounded-lg border border-white/20 py-4 transition-colors hover:border-white"><img
+              src="images/linkidin.svg" alt="لینکدین" width="24" height="24" loading="lazy" />لینکدین</a></li>
+      </ul>
+      <div class="mt-5 flex items-center gap-2 border border-white/30 p-1">
+        <label for="share-url" class="sr-only">لینک محصول</label>
+        <input id="share-url" data-share-url type="text" readonly dir="ltr"
+          class="min-w-0 flex-1 bg-transparent px-2 text-xs outline-none" />
+        <button type="button" data-share-copy
+          class="bg-white px-4 py-2 text-xs text-ink transition-colors hover:bg-leaf hover:text-white">کپی لینک</button>
+      </div>
+      <p data-share-status hidden role="status" class="mt-3 text-center text-xs text-leaf">لینک محصول کپی شد.</p>
+    </dialog>
+  </main>
+
+  <basis core="call" file="footer.inc"></basis>
+  <script src="js/swiper-bundle.min.js"></script>
+  <script src="js/jquery.fancybox.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/product-show.js"></script>
+  <script src="/_js/jquery/jquery-3.3.1.js"></script>
+  	<script>
+
+
+						window.addEventListener("load", event => {
+
+
+							<basis core="repeater" name="rep" datamembername="db.tagdesc">
+
+								<basis core="dbsource" source="media" name="db" usedforid="[##rep.current.Table2ID##]">
+									<member name="listt" type="list" request="taglist" />
+								</basis>
+
+								<basis core="print" datamembername="rep.current">
+									<face>
+var imageElement = document.getElementById("image@Table2ID");
+
+										var  naturalWidth = imageElement.naturalWidth;
+										var naturalHeight =imageElement.naturalHeight;
+										var image = $('#image@Table2ID');
+                    // alert(imageElement);
+										// alert(naturalWidth);
+										// alert(naturalHeight);
+										var xRatio = naturalWidth / image.width();
+										var yRatio = naturalHeight / image.height();
+									 // alert(xRatio);
+									//	  alert(yRatio);
+										var width = image.width();
+										var height = image.height();
+								 // alert(width);
+									//  alert(height);
+
+
+									</face>
+								</basis>
+
+								<basis core="print" datamembername="db.listt">
+									<layout>
+										var price=[@child]
+									</layout>
+									<face  >
+										{{
+											"id": "@id",
+											"xCoordinates": "@xCoordinates",
+											"yCoordinates": "@yCoordinates",
+											"mediaid": "@mediaid",
+											"usedforid": "@usedforid",
+											"link": "@link",
+											"description": "@description"
+										}},
+									</face>
+									<else-layout>
+										var price= [];
+									</else-layout>
+								</basis>
+
+
+
+								<basis core="print" datamembername="rep.current">
+									<face>
+
+
+
+
+							
+										var   iddd=@Table2ID;
+
+										tagList( price , width, height, xRatio, yRatio,iddd);
+
+
+									</face>
+
+								</basis>
+							</basis>
+
+							function tagList(price, width, height, xRatio, yRatio, iddd) {
+								for (let i = 0; i < (price.length); i++) {
+
+									$(".rrr" + iddd).append('<div data-open="false"  data-id="' + price[i].usedforid + '"   class="info  tag-item tag' + price[i].id + ' group/hot"  ><div class="cnt ">  <button type="button" data-hotspot-toggle data-reveal="zoom" data-delay="0"  aria-expanded="false" class="tag-item-image absolute left-[var(--ml)] top-[var(--mt)] z-[4] flex size-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-brand text-white ring-4 ring-white transition-transform duration-300 hover:scale-110 md:left-[var(--dl)] md:top-[var(--dt)]" data-revealed=""><span class="hot-glow" aria-hidden="true"></span><span class="hot-glow" style="animation-delay:1.1s" aria-hidden="true"></span><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" class="transition-transform duration-300 group-data-[open=true]/hot:rotate-45"><path d="M9 2v14M2 9h14" /></svg></button><div class="box"   data-id="' + price[i].usedforid + '"><div class="bdy"> <div class="load-product' + price[i].usedforid + '"></div>  </div></div></div></div>');
+
+									xCoordinates = price[i].xCoordinates / xRatio;
+									yCoordinates = price[i].yCoordinates / yRatio;
+									//  alert(yCoordinates);
+									var iconWidth = parseInt($('.tag' + price[i].id).find('.tag-item-image').width());
+									var iconHeight = $('.tag' + price[i].id).find('.tag-item-image').height();
+
+									var left = xCoordinates - iconWidth;
+									var top = yCoordinates;
+									// alert(left);
+									// alert(top);
+									$(".tag" + price[i].id).css({
+										"position": "absolute",
+										"left": left + "px",
+										"top": top + "px",
+										"z-index": "214748"
+									});
+console.log("Coordinates:", {
+    x: price[i].xCoordinates,
+    y: price[i].yCoordinates,
+    xRatio: xRatio,
+    yRatio: yRatio,
+    left: Number(price[i].xCoordinates) / xRatio,
+    top: Number(price[i].yCoordinates) / yRatio
+});
+								}
+
+							}
+
+		$('body').on('click', '.tag-item [data-hotspot-toggle]', function (e) {
+
+    e.stopPropagation();
+
+    var $btn = $(this);
+    var $tag = $btn.closest('.tag-item');
+    var id = $tag.attr("data-id");
+    var $product = $(".load-product" + id);
+
+    var isOpen = $tag.attr("data-open") === "true";
+
+    // بستن تمام باکس‌های قبلی
+    $("[class*='load-product']").hide();
+    $(".tag-item").attr("data-open", "false");
+    $(".tag-item [data-hotspot-toggle]").attr("aria-expanded", "false");
+    $(".tag-item").css("z-index", "214748");
+$(".tag-item .cnt .box").removeClass("active");
+    // اگر همان تگ باز بود، بسته بماند
+    if (isOpen) {
+        return;
+    }
+
+    // باز کردن تگ انتخاب شده
+    $tag.attr("data-open", "true");
+    $btn.attr("aria-expanded", "true");
+
+    $tag.css("z-index", "214748361");
+// اضافه کردن active به باکس محتوا
+$tag.children(".cnt").children(".box").addClass("active");
+
+    var width = $(".width-94").width() + 400;
+    var rt = $(window).width() - ($tag.offset().left + $tag.outerWidth());
+
+    $product.show();
+
+    if (rt < width) {
+        $product.addClass("load-producty").removeClass("load-productx");
+
+        $product.css({
+            "right": "33px",
+            "left": "unset"
+        });
+    } else {
+        $product.addClass("load-productx").removeClass("load-producty");
+    }
+
+    // لود اطلاعات محصول
+    if (!$product.data("loaded")) {
+
+        $product.load(
+            "load-tag.bc?type=4&ownerid=[##db.projinfo.ownerid##]&id=" + id,
+            function () {
+                $product.data("loaded", true);
+            }
+        );
+
+    }
+
+});
+
+						});
+
+					</script>
+
+   <basis core="dbsource" source="basiscore" name="db" lid="1" mid="20" usedforid="[##cms.query.id##]" >
+    <member request="json-ld" type="scalar" name="json"  />
+  </basis>
+  
+  <script  type="application/ld+json" >
+   [##db.json.Column1##]
+    </script>
+
+</body>
+
+</html>

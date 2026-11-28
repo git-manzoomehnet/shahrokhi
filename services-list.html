@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <basis core="print" datamembername="db.list">
+        <face>
+            <title>
+                [##cms.seo.title|db.list.title##]
+            </title>
+            <meta name="description" content="[##cms.seo.description|db.list.description##]" />
+            </face>
+            </basis>
+               <link rel="canonical" href="http://[##cms.request.full-url##]" />
+    <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js")</script>
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/effects.css" rel="stylesheet" />
+    <link href="css/responsive-banners.css" rel="stylesheet" />
+  </head>
+
+  <basis core="dbsource" source="basiscore" name="db" lid="1" request="seo">
+    <member name="list" type="list" request="cat" id="[##cms.query.catid##]"></member>
+</basis>
+  
+<basis core="dbsource" source="basiscore" mid="1" name="serv" lid="1" usedforid="[##cms.query.id1##]">
+  <member name="text" type="view" />
+</basis>
+<basis core="dbsource" source="basiscore" name="db" mid="1" lid="1" catid="[##cms.query.catid##]">
+     <member name="navigation" type="tree" request="navcatid" parentid="[##cms.query.catid##]"></member>
+</basis>
+<basis core="dbsource" source="basiscore" name="list" mid="1" lid="1" catid="223341">
+    <member name="serv" type="list"  typeid="159" size="60x60" link="service.bc" propertyid="7245,7249"></member>
+  </basis>
+
+
+  <body class="bg-[#171717] font-yekan text-white">
+ 
+    <basis core="call" file="header.inc"></basis>
+
+    <main class="relative">
+      <div class="relative">
+      <section data-reveal="hero" data-banner-ratio="1600/760" data-banner-mobile-ratio="500" class="relative h-svh min-h-[560px] overflow-hidden bg-[#171717]">
+        <div class="hero-img absolute inset-0 overflow-hidden">
+          <div class="hero-img-in absolute inset-0 overflow-hidden">
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/service-list-mob.png" width="390" height="500" />
+              <img src="images/banner-service.png" alt="پرگولای متحرک با دک چوبی و استخر؛ خدمات گروه ساختمانی شاهرخی" width="1600" height="760" loading="lazy" class="hero-cover absolute inset-0 size-full object-cover" />
+            </picture>
+          </div>
+          <div class="absolute inset-0 bg-linear-to-b from-black/45 via-transparent to-black/25" aria-hidden="true"></div>
+        </div>
+        <basis core="print" datamembername="serv.text">
+  <face filter="typeid=150">
+        <p data-reveal="up" data-delay="1500" class="absolute inset-x-0 bottom-[150px] text-center text-[20px] font-medium leading-9 text-white max-lg:hidden">@answer</p>
+        </face>
+        </basis>
+        <!-- scroll line, same animation as the home hero -->
+        <div class="pointer-events-none absolute bottom-0 left-1/2 z-[3] h-[130px] w-px [clip-path:inset(0_-2px)]" aria-hidden="true">
+          <span class="absolute inset-0 bg-white/40"></span>
+          <span class="animate-scroll-line absolute -left-[0.5px] top-0 h-[60px] w-[2px] bg-white"></span>
+        </div>
+      </section>
+      </div>
+
+      <section class="bg-white pb-[65px] pt-[72px] text-ink lg:pb-[180px] lg:pt-[54px]">
+        <div class="wrap !max-w-[1400px] max-md:!px-5">
+
+<basis core="print" datamembername="serv.text">
+  <face filter="typeid=150">
+    <h1 data-reveal="up" class="text-center text-[20px] font-medium leading-[35px] lg:text-start lg:text-[22px] lg:font-normal lg:leading-[38px]">@title</h1>
+</face>
+</basis>
+<basis core="print" datamembername="serv.text">
+  <face filter="prpid=7244">
+          <div data-more data-open="false" class="group/more relative mt-3 lg:mt-5">
+            <div data-reveal="up" data-delay="150" class="relative overflow-hidden max-lg:max-h-[112px] max-lg:transition-[max-height] max-lg:duration-500 max-lg:group-data-[open=true]/more:max-h-[900px]">
+              <div class="text-justify text-[14px] font-light leading-[26px] lg:leading-6">
+              <p>@answer</p>     </div>
+              <span class="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-linear-to-t from-white to-transparent transition-opacity duration-300 group-data-[open=true]/more:opacity-0 lg:hidden" aria-hidden="true"></span>
+            </div>
+            <button type="button" data-more-toggle aria-expanded="false" class="mx-auto mt-0.5 flex flex-col items-center text-[13px] leading-5 text-ink lg:hidden">
+              <span data-more-label>مشاهده بیشتر</span>
+              <svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform duration-300 group-data-[open=true]/more:rotate-180"><path d="m2 4.5 5 5 5-5" /></svg>
+            </button>
+          </div>
+  </face>
+</basis>
+
+      
+
+          <ul class="mx-auto mt-10 grid max-w-[925px] gap-y-[25px] max-md:mx-[15px] md:grid-cols-2 md:gap-x-[27px] lg:mt-[104px] lg:gap-y-[43px]">
+          
+          <basis core="print" datamembername="list.serv">
+            <face>
+  <li data-reveal="draw" data-delay="@rownumber0">
+              <a href="/@link" class="group/svc relative block rounded-2xl text-ink lg:min-h-[208px]">
+                <div class="svc-sweep absolute inset-0 rounded-2xl" aria-hidden="true"><span class="svc-ring svc-ring-solid block size-full rounded-2xl"></span></div>
+                <h2 class="flex flex-col items-center gap-3.5 pt-4 text-[16px] font-medium leading-6 lg:absolute lg:right-[26px] lg:top-0 lg:-translate-y-1/2 lg:flex-row lg:gap-2 lg:bg-white lg:px-2 lg:pt-0">
+                  <img src="/@00060x00060prp" alt="@title" width="60" height="60" loading="lazy" class="size-14 object-contain lg:size-[52px]" />
+                  <span class="lg:after:content-[':']">@title</span>
+                </h2>
+                <div data-reveal="up" data-delay="500" class="px-[18px] pb-[18px] pt-3 text-center lg:px-8 lg:pb-[26px] lg:pt-[58px] lg:text-start">
+                  <p class="text-[14px] font-light leading-6 transition-colors duration-300 group-hover/svc:text-leaf max-lg:mx-auto lg:text-justify lg:text-[16px] lg:leading-[29px]">@prp_7245</p>
+                  <span class="mt-2.5 flex items-center justify-center gap-2 text-[14px] leading-6 transition-colors duration-300 group-hover/svc:text-leaf lg:mt-[18px] lg:justify-start">
+                    مشاهده
+                    <svg width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="transition-transform duration-300 group-hover/svc:-translate-x-1"><path d="M6.5 1 1.5 6.5l5 5.5" /></svg></span>
+                </div>
+              </a>
+            </li>
+        
+            </face>
+          </basis>
+          
+          </ul>
+        </div>
+      </section>
+    </main>
+
+ 
+    <basis core="call" file="footer.inc"></basis>
+
+    <script src="js/common.js"></script>
+    <script src="js/pg-services-list.js"></script>
+  </body>
+</html>

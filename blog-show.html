@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <basis core="print" datamembername="db.list">
+    <face>
+      <title>
+        [##cms.seo.title|db.list.title##]
+      </title>
+      <meta name="description" content="[##cms.seo.description|db.list.description##]" />
+    </face>
+  </basis>
+  <link rel="canonical" href="http://[##cms.request.full-url##]" />
+  <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+  <script>
+    document.documentElement.classList.add("js")
+  </script>
+  <link href="css/swiper-bundle.min.css" rel="stylesheet" />
+  <link href="css/jquery.fancybox.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/effects.css" rel="stylesheet" />
+</head>
+
+<basis core="dbsource" source="basiscore" name="db" lid="1" request="seo">
+  <member name="list" type="list" request="product" id="[##cms.query.id##]" />
+</basis>
+
+<basis core="dbsource" source="basiscore" mid="1" name="db" lid="1" usedforid="[##cms.query.id##]">
+  <member name="view-product" type="view" />
+
+  <member name="navigation" type="tree" request="navigationcat" />
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="[##cms.query.id##]" sourcemid="1">
+  <member name="gallery" type="list" format="4" />
+</basis>
+
+
+<basis core="dbsource" source="basiscore" mid="1" name="db" lid="1" usedforid="[##cms.query.id##]">
+  <member name="text" type="view" postsql="select * from [db.text] where prpid=7246" />
+
+</basis>
+
+
+<basis core="dbsource" source="basiscore" mid="1" name="db" lid="1" usedforid="[##cms.query.id##]">
+  <member name="relpro" link="product.bc" type="list" blgid="221" typeid="159" size="500x500" />
+  <member name="relarc" link="article.bc" type="list" blgid="222" propertyid="7249,7245"  typeid="159" />
+
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="[##cms.query.id##]" sourcemid="1">
+  <member name="video" type="list" format="3" />
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="[##cms.query.id##]" sourcemid="1">
+  <member name="catalog" type="list" format="pdf" />
+</basis>
+
+
+<basis core="dbsource" source="trust_login" name="rkey" rkey="[##cms.cookie.rkey##]">
+    <member name="userid1" type="scalar" request="userid"></member>
+</basis>
+<basis core="dbsource" source="trust_login" mid="24" name="info" lid="1" request="information"
+    rkey="[##cms.cookie.rkey##]">
+    <member name="view-info" type="view"></member>
+</basis>
+<basis core="dbsource" source="trust_login" name="captcha" cache="refresh">
+    <member name="captcha" type="scalar" request="captcha"></member>
+</basis>
+
+
+<basis core="dbsource" source="userbehavior" name="list" usedforid="[##cms.query.id##]">
+    <member name="comment" type="list" request="listcomment"></member>
+
+</basis>
+
+
+
+
+
+
+<body class="bg-[#171717] font-yekan text-white">
+
+  <basis core="call" file="header.inc"></basis>
+
+  <main class="pt-[80px] pb-[70px] lg:pb-[90px] lg:pt-[149px] ">
+    <div class="wrap !max-w-[1400px] max-md:!px-5">
+      <nav aria-label="مسیر صفحه" class="flex h-8 items-center text-[12px] leading-5 text-white/60 lg:hidden">
+        <ol class="flex items-center gap-1.5">
+          <li><a href="/" class="hover:text-white">خانه</a></li>
+          <li aria-hidden="true">/</li>
+            <basis core="print" datamembername="db.navigation">
+              <face filter="parentcatid <> 221108">
+          <li><a href="/@link" aria-current="page" class="hover:text-white">@title</a></li>
+          </face>
+          </basis>
+        </ol>
+      </nav>
+
+      <div class="mt-px flex flex-col gap-8 lg:mt-0 lg:flex-row lg:items-start lg:gap-[23px]">
+
+        <!-- sidebar: sticky column on desktop, two columns on tablet, hidden on phones -->
+        <aside
+          class="hidden w-full shrink-0 gap-6 max-lg:order-2 md:grid md:grid-cols-2 lg:sticky lg:top-[120px] lg:flex lg:w-[357px] lg:flex-col lg:self-start">
+        
+              <basis core="print" datamembername="db.relpro">
+                <layout>
+                    <section data-reveal="right" aria-labelledby="rel-products" class="border border-white/40 p-4">
+            <h2 id="rel-products" class="mb-3 text-[20px] font-normal leading-[35px] text-white">محصولات مرتبط</h2>
+            <ul class="thin-scroll-light max-h-[176px] space-y-4 overflow-y-auto pe-3" tabindex="0"
+              aria-label="فهرست محصولات مرتبط">
+              @child
+                 </ul>
+          </section>
+                </layout>
+                <face>
+
+
+                  <li><a href="/@link" class="group/r flex items-end gap-4"><img src="/@type_159"
+                        alt="@title" width="120" height="84" loading="lazy"
+                        class="h-[84px] w-[120px] object-cover" /><span
+                        class="pb-3 text-[14px] font-medium leading-[22px] text-white"><span class="block"> 
+                          @title</span><span
+                          class="mt-3 flex items-center gap-1.5 font-light text-white/80 group-hover/r:text-white"><img
+                            src="images/plus.svg" alt="@title" width="9" height="9" loading="lazy"
+                            class="size-[9px]" />مشاهده</span></span></a></li>
+                </face>
+              </basis>
+         
+        
+
+                            <basis core="print" datamembername="db.relarc">
+                              <layout>
+                                  <section data-reveal="right" data-delay="150" aria-labelledby="rel-articles"
+            class="border border-white/40 p-4">
+            <h2 id="rel-articles" class="mb-3 text-[20px] font-normal leading-[35px] text-white">مقالات مرتبط</h2>
+            <ul class="thin-scroll-light max-h-[176px] space-y-4 overflow-y-auto pe-3" tabindex="0"
+              aria-label="فهرست مقالات مرتبط">
+              @child
+  </ul>
+          </section>
+
+                              </layout>
+                <face>
+              <li><a href="/@link" class="group/r flex items-end gap-4"><img src="/@type_159"
+                    alt="@title" width="120" height="84" loading="lazy"
+                    class="h-[84px] w-[120px] object-cover" /><span
+                    class="pb-3 text-[14px] font-medium leading-[22px] text-white"><span class="block">
+                      @title</span><span
+                      class="mt-3 flex items-center gap-1.5 font-light text-white/80 group-hover/r:text-white"><img
+                        src="images/plus.svg" alt="@title" width="9" height="9" loading="lazy"
+                        class="size-[9px]" />مشاهده</span></span></a></li>
+     </face>
+     </basis>
+          
+          <a data-reveal="right" data-delay="300" href="/تماس-با-گروه-ساختمانی-شاهرخی"
+            class="block rounded-lg bg-pill py-3 text-center text-[16px] font-bold leading-7 text-white transition-colors hover:bg-leaf md:col-span-2 lg:col-span-1">تماس
+            با ما</a>
+        </aside>
+
+        <article class="min-w-0 flex-1 max-lg:order-1 content-blogshow">
+
+          <basis core="print" datamembername="db.gallery">
+            <face filter="ord=1">
+  <img data-reveal="zoom" src="images/banner-top-show-blog.png"
+            alt="@name" width="1020" height="440" loading="lazy"
+            class="aspect-[1020/440] w-full object-cover" />
+            </face>
+          </basis>
+        
+<basis core="print" datamembername="db.view-product">
+  <face filter="typeid=150">
+  <h1 data-reveal="up"
+            class="mt-3 text-[20px] font-medium leading-[35px] text-white lg:mt-8 lg:text-[24px] lg:leading-[41px]">
+          @answer</h1>
+  </face>
+</basis>
+        
+          <div data-reveal="up" data-delay="100"
+            class="mt-3 flex items-center justify-between text-[14px] leading-6 text-white lg:leading-[22px]">
+           <basis core="print" datamembername="db.view-product">
+  <face filter="prpid=7249">
+     <time datetime="@answer">@answer</time>
+     </face>
+     </basis>
+            <button type="button" data-share aria-label="اشتراک‌گذاری مقاله"
+              class="flex items-center gap-1 text-white hover:text-leaf">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                aria-hidden="true">
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4" /></svg>
+            </button>
+          </div>
+
+          <div data-reveal="up" data-delay="150"
+            class="mt-3 space-y-3 text-justify text-[14px] font-light leading-[22px] text-white lg:mt-4 lg:text-[13px] lg:leading-5">
+            
+                 <basis core="print" datamembername="db.view-product">
+  <face filter="prpid=7244">
+
+<p>@answer</p>
+
+    </face>
+    </basis>
+          <basis core="print" datamembername="db.text">
+  <face filter="rownumber=1">
+            <h2 class="pt-1 text-[18px] font-medium leading-[22px] lg:font-normal">@text</h2>
+            <p class="lg:font-normal lg:leading-[22px]">@largetext </p>
+            </face>
+            </basis>
+          </div>
+
+          <!-- image on the right, text on the left, vertically centred -->
+          <div class="my-3 grid items-center gap-3 md:my-6 md:grid-cols-2 md:gap-8 xl:grid-cols-[minmax(0,520px)_1fr]">
+            
+            
+            
+            <basis core="print" datamembername="db.gallery">
+              <face filter="ord=2">
+      <img data-reveal="right" src="/@largeimg" alt="@name"
+              width="520" height="360" loading="lazy" class="aspect-[520/360] w-full object-cover" />
+
+              </face>
+            </basis>
+      
+
+
+            <div data-reveal="left" data-delay="150"
+              class="space-y-3 text-justify text-[14px] font-light leading-6 text-white lg:text-[13px] lg:font-normal lg:leading-5">
+             
+               <basis core="print" datamembername="db.text">
+  <face filter="rownumber=2">
+    @text 
+
+    @largetext
+   
+    <div class="max-md:hidden">
+                <h3 class="text-[18px] font-normal leading-[22px]">@text</h3>
+                <p class="mt-2">@largetext</p>
+              </div>
+
+               </face>
+    </basis>
+            </div>
+          </div>
+
+          <!-- phone only: related products carousel -->
+        
+
+                <basis core="print" datamembername="db.relpro">
+                  <layout>
+                      <section data-reveal="up" aria-labelledby="mrp-title" class="my-8 md:hidden">
+            <div class="mb-3 flex items-center justify-between">
+              <h2 id="mrp-title" class="text-[20px] font-normal leading-[35px] text-white">محصولات مرتبط</h2>
+              <div class="flex items-center gap-4 text-white"><button type="button" data-mrp-prev aria-label="قبلی"
+                  class="p-1"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor"
+                    stroke-width="1.5" aria-hidden="true">
+                    <path d="M1 1l10 10L1 21" /></svg></button><button type="button" data-mrp-next aria-label="بعدی"
+                  class="p-1"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor"
+                    stroke-width="1.5" aria-hidden="true">
+                    <path d="M11 1L1 11l10 10" /></svg></button></div>
+            </div>
+            <div id="mrp-sw" class="swiper">
+              <div class="swiper-wrapper">
+
+                @child
+    </div>
+            </div>
+          </section>
+
+                  </layout>
+                  <face>
+   <a href="/@link" class="swiper-slide !w-[288px]"><span
+                    class="block rounded-2xl bg-white"><img src="/@type_159" alt="@title" width="288"
+                      height="288" loading="lazy" class="aspect-square w-full object-contain" /></span><span
+                    class="mt-1 block text-center text-[14px] font-normal leading-6 text-white">@title</span></a>
+
+                  </face>
+                </basis>
+             
+          
+
+       
+      
+               <basis core="print" datamembername="db.text">
+  <face filter="rownumber=3">
+          <div data-reveal="up"
+            class="space-y-3 text-justify text-[14px] font-normal leading-6 text-white lg:text-[13px] lg:leading-[22px]">
+            <p>@text 
+              @largetext </p>
+          </div>
+</face>
+</basis>
+          <!-- video -->
+           <basis core="print" datamembername="db.video">
+            <face>
+    <div data-reveal="zoom" data-video
+            class="relative mt-6 aspect-[1020/440] overflow-hidden bg-black lg:mt-8 rounded-2xl">
+            <video data-video-el preload="none" playsinline poster="images/poster-video.png"
+              aria-label="ویدیوی معرفی گروه ساختمانی شاهرخی" class="size-full object-cover">
+              <source src="/@largeimg" type="video/mp4" />
+              مرورگر شما از پخش ویدیو پشتیبانی نمی‌کند.
+            </video>
+            <button type="button" data-video-play aria-label="پخش ویدیو"
+              class="absolute inset-0 flex items-center justify-center bg-black/10 transition-colors hover:bg-black/25">
+              <img src="images/play.svg" alt="پخش" width="28" height="33" loading="lazy" class="size-auto" />
+            </button>
+          </div>
+            </face>
+           </basis>
+      
+  <basis core="print" datamembername="db.text">
+  <face filter="rownumber=4">
+          <div data-reveal="up"
+            class="mt-6 space-y-3 text-justify text-[14px] font-normal leading-[22px] text-white lg:mt-8 lg:text-[13px]">
+            <h2 class="text-[18px] leading-[22px] md:hidden">@text</h2>
+            <p>@largetext</p>
+          </div>
+</face>
+</basis>
+          <!-- CTA: dedicated phone image, 9px side margins (11px wider than the text column on each side) -->
+          <div data-reveal="zoom" class="relative mt-6 overflow-hidden bg-black max-md:-mx-[11px] lg:mt-8 rounded-2xl">
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/cta-mob.png" width="370" height="380" />
+              <img src="images/cta-blog.png" alt="پرگولای آبی کنار استخر برای دعوت به مشاوره" width="1020" height="400"
+                loading="lazy" class="aspect-[370/380] w-full object-cover md:aspect-[1020/400]" />
+            </picture>
+            <div
+              class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-black/40 px-[25px] text-center md:px-4 rounded-2xl">
+              <p
+                class="max-w-[320px] text-[20px] font-medium leading-[31px] text-white md:max-w-none md:text-[24px] md:leading-[37px]">
+                پشتیبانی و مشاوره تخصصی از سوی کارشناسان ما در اختیار شماست.</p>
+              <a href="/تماس-با-گروه-ساختمانی-شاهرخی"
+                class="bg-white px-[37px] py-[11px] text-[14px] font-normal leading-6 text-ink transition-colors hover:bg-leaf hover:text-white md:text-[16px] md:font-bold md:leading-7">تماس
+                با ما</a>
+            </div>
+          </div>
+
+          <!-- phone only: related articles carousel (date + icon sit under the image) -->
+        
+                <basis core="print" datamembername="db.relarc">
+                  <layout>
+                      <section data-reveal="up" aria-labelledby="mrb-title" class="mt-10 md:hidden">
+            <div class="mb-3 flex items-center justify-between">
+              <h2 id="mrb-title" class="text-[22px] font-normal leading-[38px] text-white">بلاگ مرتبط</h2>
+              <div class="flex items-center gap-4 text-white"><button type="button" data-mrb-prev aria-label="قبلی"
+                  class="p-1"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor"
+                    stroke-width="1.5" aria-hidden="true">
+                    <path d="M1 1l10 10L1 21" /></svg></button><button type="button" data-mrb-next aria-label="بعدی"
+                  class="p-1"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor"
+                    stroke-width="1.5" aria-hidden="true">
+                    <path d="M11 1L1 11l10 10" /></svg></button></div>
+            </div>
+            <div id="mrb-sw" class="swiper">
+              <div class="swiper-wrapper">
+
+                @child
+
+  </div>
+            </div>
+          </section>
+
+                  </layout>
+                  <face>
+      <a href="/@link" class="swiper-slide !w-[84%]"><img src="/@type_159"
+                    alt="@title" width="353" height="260" loading="lazy"
+                    class="aspect-[353/260] w-full rounded-2xl object-cover" /><time datetime="@prp_7249"
+                    class="mt-3 flex items-center justify-start gap-2 text-[14px] font-normal leading-6 text-white/70"><img
+                      src="images/circum_calendar.svg" alt="تاریخ انتشار" width="20" height="20" loading="lazy"
+                      class="size-5" /><span dir="ltr">@prp_7249</span></time><span
+                    class="mt-1 line-clamp-3 block text-justify text-[14px] font-light leading-6 text-white">
+                  @prp_7245</span></a>
+                  </face>
+                </basis>
+          
+               
+            
+  
+              <basis core="print" datamembername="db.view-product">
+                <layout>
+                          <!-- FAQ -->
+          <section data-reveal="up" aria-labelledby="faq-title" class="mt-10 lg:mt-12">
+            <h2 id="faq-title"
+              class="mb-3 text-[20px] font-medium leading-[35px] text-white lg:mb-4 lg:text-[24px] lg:font-bold lg:leading-[37px]">
+              سوالات متداول</h2>
+            <ul data-accordion class="border-t border-white/50">
+
+              @child
+              
+            </ul>
+          </section>
+                </layout>
+                <face filter="question = 'سوالات متداول' ">
+   <li class="border-b border-white/50">
+                <h3><button type="button" aria-expanded="false" aria-controls="faq-1"
+                    class="group/q flex w-full items-center justify-between gap-4 py-3 text-start text-[14px] font-normal leading-6 text-white lg:py-4 lg:text-[16px] lg:leading-[27px]"><span>
+                    @text</span><span class="shrink-0"><img
+                        src="images/plus.svg" alt="باز کردن پاسخ" width="17" height="17" loading="lazy"
+                        class="group-aria-expanded/q:hidden" /><img src="images/close.svg" alt="بستن پاسخ" width="17"
+                        height="17" loading="lazy" class="hidden group-aria-expanded/q:block" /></span></button></h3>
+                <div id="faq-1" class="acc-panel">
+                  <div
+                    class="pb-4 text-justify text-[14px] font-light leading-[22px] text-white lg:text-[16px] lg:font-normal lg:leading-[27px]">
+                @largetext</div>
+                </div>
+              </li>
+             
+                </face>
+              </basis>
+           
+        </article>
+      </div>
+
+      <!-- comments -->
+      <section aria-labelledby="comments-title" class="mt-12 lg:mt-20">
+        <h2 data-reveal="right" id="comments-title"
+          class="mb-3 text-[22px] font-normal leading-[38px] text-white lg:mb-4 lg:text-[32px] lg:leading-[55px]">نظرات
+          شما برای ما ارزشمند هست</h2>
+        <div class="grid gap-8 lg:grid-cols-[minmax(0,635fr)_minmax(0,723fr)] lg:gap-[33px]">
+
+          <!-- form -->
+          <div data-reveal="right" data-delay="100">
+            <p data-form-success hidden role="status" tabindex="-1"
+              class="rounded-lg border border-leaf bg-leaf/10 px-5 py-10 text-center text-[14px] leading-8 text-white outline-none">
+              دیدگاه شما با موفقیت ثبت شد و پس از تأیید مدیر در سایت نمایش داده می‌شود.</p>
+            <form  action="/add-comment.bc" method="POST" id="send-comment" novalidate>
+              <p data-form-error hidden role="alert"
+                class="mb-3 rounded-lg border border-red-500 bg-red-950/40 px-4 py-3 text-[14px] text-red-300">لطفاً
+                فیلدهای الزامی را به‌درستی تکمیل کنید.</p>
+              <div class="space-y-2 lg:space-y-3">
+                <div data-field>
+                  <div class="relative">
+                    <input id="cm-name" name="title" type="text" required autocomplete="name" placeholder=" "
+                      class="peer h-12 w-full border-0 border-b border-white/60 bg-transparent px-0 pt-4 text-[14px] leading-6 text-white outline-none focus:border-white aria-[invalid=true]:border-red-500" />
+                    <label for="cm-name"
+                      class="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 text-[14px] leading-6 text-white transition-all duration-200 peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px]">نام
+                      و نام خانوادگی<span class="text-red-400">*</span></label>
+                  </div>
+                  <p data-field-error hidden class="mt-1 text-[12px] text-red-400">نام خود را وارد کنید.</p>
+                </div>
+                <div data-field>
+                  <div class="relative">
+                    <input id="cm-email" name="email" type="email" required dir="ltr" autocomplete="email"
+                      placeholder=" "
+                      class="peer h-12 w-full border-0 border-b border-white/60 bg-transparent px-0 pt-4 text-[14px] leading-6 text-white outline-none focus:border-white aria-[invalid=true]:border-red-500" />
+                    <label for="cm-email"
+                      class="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 text-[14px] leading-6 text-white transition-all duration-200 peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px]">ایمیل<span
+                        class="text-red-400">*</span></label>
+                  </div>
+                  <p data-field-error hidden class="mt-1 text-[12px] text-red-400">ایمیل معتبر وارد کنید.</p>
+                </div>
+                <div data-field>
+                  <div class="relative">
+                    <input id="cm-phone" name="phone" type="tel" dir="ltr" autocomplete="tel" placeholder=" "
+                      class="peer h-12 w-full border-0 border-b border-white/60 bg-transparent px-0 pt-4 text-[14px] leading-6 text-white outline-none focus:border-white" />
+                    <label for="cm-phone"
+                      class="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 text-[14px] leading-6 text-white transition-all duration-200 peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px]">تلفن</label>
+                  </div>
+                </div>
+                <div data-field>
+                  <div class="relative">
+                    <textarea id="cm-text" name="comment" rows="4" required placeholder=" "
+                      class="peer h-[135px] w-full resize-none border-0 border-b border-white/60 bg-transparent px-0 pt-8 text-[14px] leading-6 text-white outline-none focus:border-white aria-[invalid=true]:border-red-500"></textarea>
+                    <label for="cm-text"
+                      class="pointer-events-none absolute right-0 top-3 text-[14px] leading-6 text-white transition-all duration-200 peer-focus:top-0 peer-focus:text-[11px] peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:text-[11px]">دیدگاه
+                      شما<span class="text-red-400">*</span></label>
+                  </div>
+                  <p data-field-error hidden class="mt-1 text-[12px] text-red-400">دیدگاه خود را بنویسید.</p>
+                </div>
+              </div>
+
+              <div data-field class="mt-3.5">
+                <div class="flex h-12 items-center gap-3 border-b border-white/60 focus-within:border-white">
+                  <div class="relative h-full flex-1">
+                    <input id="cm-captcha" name="captcha" type="text" required dir="ltr" autocomplete="off"
+                      aria-describedby="cm-captcha-img" placeholder=" "
+                      class="peer h-full w-full border-0 bg-transparent px-0 pt-4 text-[14px] leading-6 text-white outline-none aria-[invalid=true]:text-red-400" />
+                    <label for="cm-captcha"
+                      class="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 text-[14px] leading-6 text-white transition-all duration-200 peer-focus:top-0 peer-focus:translate-y-0 peer-focus:text-[11px] peer-[:not(:placeholder-shown)]:top-0 peer-[:not(:placeholder-shown)]:translate-y-0 peer-[:not(:placeholder-shown)]:text-[11px]">کد
+                      امنیتی را وارد نمایید<span class="text-red-400">*</span></label>
+                  </div>
+                  <button type="button" id="refreshimg" data-captcha-refresh aria-label="دریافت کد امنیتی جدید"
+                    class="shrink-0 p-1 text-white"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"
+                      stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                      <path d="M20 12a8 8 0 1 1-2.5-5.8M20 4v5h-5" /></svg></button>
+
+<span class="load-captcha">
+                                    <img id="cm-captcha-img" src="[##captcha.captcha.captcha##]" alt="تصویر کد امنیتی" width="75" height="36"
+                    loading="lazy" class="h-9 w-[75px] shrink-0">
+                                    <input type="hidden" name="captchaid" value="[##captcha.captcha.captcha##]">
+                                </span>
+
+                
+                </div>
+                <p data-field-error hidden class="mt-1 text-[12px] text-red-400">کد امنیتی را وارد کنید.</p>
+              </div>
+
+              <button type="submit"
+                class="mt-3.5 h-12 w-full rounded-lg bg-white text-[16px] font-normal leading-7 text-[#171717] transition-colors hover:border-brand hover:bg-brand hover:text-white lg:border-x-0 lg:border-y lg:border-white/60 lg:bg-transparent lg:text-white">ثبت</button>
+            <input type="hidden" name="userid" value="[##rkey.userid1.userid##]">
+                            <input type="hidden" name="usedforid" value="[##cms.query.id##]">
+                            <input type="hidden" name="mmmm" value="1">
+                            <input type="hidden" name="name" value="
+<basis core='print' datamembername='db.view-product'  >
+<face filter='typeid=150'>
+@answer</face></basis>">
+
+           </form>
+          <p class="resultform"></p>
+          </div>
+
+          <!-- submitted comments: carousel -->
+          <div data-reveal="left" data-delay="200" class="flex flex-col" data-comments>
+            <h3 class="mb-3 text-[16px] font-normal leading-7 text-white">دیدگاه‌های ثبت شده</h3>
+            <div class="flex min-h-[300px] flex-1 flex-col rounded-2xl border border-white/50 p-5">
+              
+                   <basis core="print" datamembername="list.comment" >
+
+
+                    <layout>
+                      <div id="cm-swiper" class="swiper relative w-full flex-1">
+                <div class="swiper-wrapper" style="position:absolute;inset:0">
+                      @child
+                      </div>
+              </div>
+              
+                    </layout>
+                    <else-layout>
+                      <p data-comments-empty  class="m-auto text-center text-[16px] leading-7 text-white/80">دیدگاهی ثبت
+                نشده است، اولین نفر باشید.</p>
+                    </else-layout>
+                    <face>
+   <div class="swiper-slide">
+                    <article class="flex h-full flex-col justify-center">
+                      <p class="text-[12px] text-white/60">@username · <time datetime="@date">@date
+                          </time></p>
+                      <p
+                        class="thin-scroll-light mt-3 max-h-[240px] overflow-y-auto break-words pe-3 text-justify text-[14px] font-light leading-6 text-white">
+                       @comment</p>
+                    </article>
+                  </div>
+
+                    </face>
+                   </basis>
+               
+              
+                
+              <div class="mt-auto flex items-center justify-center gap-6 pt-4" data-comments-nav>
+                <button type="button" data-cm-prev aria-label="دیدگاه قبلی" class="p-2"><img src="images/right.svg"
+                    alt="" width="10" height="20" loading="lazy" class="h-5 w-auto" /></button>
+                <button type="button" data-cm-next aria-label="دیدگاه بعدی" class="p-2"><img src="images/left.svg"
+                    alt="" width="10" height="20" loading="lazy" class="h-5 w-auto" /></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <dialog id="share-dialog" aria-labelledby="share-title"
+      class="m-auto w-[calc(100%-32px)] max-w-[420px] rounded-2xl border border-white/30 bg-[#171717] p-6 text-white backdrop:bg-black/70">
+      <div class="mb-5 flex items-center justify-between">
+        <h2 id="share-title" class="text-base">اشتراک‌گذاری مقاله</h2>
+        <button type="button" data-share-close class="p-1"><img src="images/close.svg" alt="بستن پنجره اشتراک‌گذاری"
+            width="17" height="17" loading="lazy" /></button>
+      </div>
+      <ul class="grid grid-cols-3 gap-3 text-center text-xs">
+        <li><a data-share-link="telegram" href="https://t.me/share/url?url=[##cms.request.full-url##]" target="_blank" rel="noopener"
+            class="flex flex-col items-center gap-2 rounded-lg border border-white/20 py-4 transition-colors hover:border-white"><img
+              src="images/ic_round-telegram.svg" alt="تلگرام" width="24" height="24" loading="lazy" />تلگرام</a></li>
+        <li><a data-share-link="whatsapp" href="https://api.whatsapp.com/send?text=[##cms.request.full-url##]" target="_blank" rel="noopener"
+            class="flex flex-col items-center gap-2 rounded-lg border border-white/20 py-4 transition-colors hover:border-white"><img
+              src="images/ri_whatsapp-fill.svg" alt="واتساپ" width="24" height="24" loading="lazy" />واتساپ</a></li>
+        <li><a data-share-link="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=[##cms.request.full-url##]" target="_blank"
+            rel="noopener"
+            class="flex flex-col items-center gap-2 rounded-lg border border-white/20 py-4 transition-colors hover:border-white"><img
+              src="images/linkidin.svg" alt="لینکدین" width="24" height="24" loading="lazy" />لینکدین</a></li>
+      </ul>
+      <div class="mt-5 flex items-center gap-2 border border-white/30 p-1">
+        <label for="share-url" class="sr-only">لینک مقاله</label>
+        <input id="share-url" data-share-url type="text" readonly dir="ltr"
+          class="min-w-0 flex-1 bg-transparent px-2 text-xs outline-none" />
+        <button type="button" data-share-copy
+          class="bg-white px-4 py-2 text-xs text-ink transition-colors hover:bg-leaf hover:text-white">کپی لینک</button>
+      </div>
+      <p data-share-status hidden role="status" class="mt-3 text-center text-xs text-leaf">لینک مقاله کپی شد.</p>
+    </dialog>
+  </main>
+
+
+  <basis core="call" file="footer1.inc"></basis>
+  <script src="js/common.js"></script>
+  <script src="js/swiper-bundle.min.js"></script>
+  <script src="js/jquery.fancybox.min.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/pg-common.js"></script>
+  <script src="js/pg-blog-show.js"></script>
+  <basis core="dbsource" source="basiscore" name="db" lid="1" mid="1" usedforid="[##cms.query.id##]" >
+    <member request="json-ld" type="scalar" name="json"  />
+  </basis>
+  
+  <script  type="application/ld+json" >
+   [##db.json.Column1##]
+    </script>
+
+     <script src="/_js/jquery/jquery-3.3.1.js"></script>
+ <script>
+  
+   $(document).ready(function (e) {
+            $("#refreshimg").click(function (e) {
+                $(".load-captcha").load("/captcha.bc?type=1")
+            })
+        })
+        $(document).ready(function (e) {
+
+            $("#send-comment").submit(function (e) {
+                $.ajax({
+                    type: "POST",
+                    url: "/add-comment.bc",
+                    data: $("#send-comment").serialize(),
+                    success: function (e) {
+
+                        $(".resultform").html(e);
+                       
+                        setTimeout(function () { $(".resultform").hide() }, 5000);
+                       
+                    }
+                }), e.preventDefault()
+            })
+        })
+ </script>
+</body>
+
+</html>

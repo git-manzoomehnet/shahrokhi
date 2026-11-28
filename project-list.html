@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <basis core="print" datamembername="db.list">
+        <face>
+            <title>
+                [##cms.seo.title|db.list.title##]
+            </title>
+            <meta name="description" content="[##cms.seo.description|db.list.description##]" />
+            </face>
+            </basis>
+               <link rel="canonical" href="http://[##cms.request.full-url##]" />
+    <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js")</script>
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/effects.css" rel="stylesheet" />
+    <link href="css/responsive-banners.css" rel="stylesheet" />
+  </head>
+   <basis core="dbsource" source="basiscore" name="db" lid="1" request="seo">
+    <member name="list" type="list" request="cat" id="[##cms.query.catid##]"></member>
+</basis>
+
+<basis core="dbsource" source="basiscore" name="db" mid="19" lid="1" catid="[##cms.query.catid##]">
+    <member name="product-list" type="list"  typeid="159" propertyid="61028"  link="project.bc"></member>
+    <member name="navigation" type="tree" request="navcatid" parentid="[##cms.query.catid##]"></member>
+</basis>
+  <body class="bg-[#171717] font-yekan text-white">
+ 
+    <basis core="call" file="header.inc"></basis>
+
+    <main class="relative">
+      <section data-reveal="hero" data-banner-ratio="1600/758" data-banner-mobile-ratio="500" class="relative h-svh min-h-[560px] overflow-hidden bg-[#171717]">
+        <div class="hero-img absolute inset-0 overflow-hidden">
+          <div class="hero-img-in absolute inset-0 overflow-hidden">
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/project-list-mob.png" width="390" height="500" />
+              <img src="images/hero-desc-project.png" alt="نمای سقف و پنجره‌های پروژه‌های گروه ساختمانی شاهرخی" width="1600" height="758" loading="lazy" class="hero-cover absolute inset-0 size-full object-cover" />
+            </picture>
+          </div>
+          <div class="absolute inset-0 bg-linear-to-b from-black/65 via-black/25 to-black/55" aria-hidden="true"></div>
+        </div>
+
+        <div class="wrap relative max-lg:hidden">
+          <hr class="absolute inset-x-6 top-[111px] border-0 border-t border-white/70 min-[1448px]:inset-x-0" />
+          <nav aria-label="مسیر صفحه" data-reveal="right" data-delay="1300" class="absolute inset-x-6 top-[125px] text-[13px] text-white min-[1448px]:inset-x-0">
+            <ol class="flex items-center gap-x-2">
+              <li><a href="/" class="hover:text-leaf">خانه</a></li>
+              <li aria-hidden="true">|</li>
+               <basis core="print" datamembername="db.navigation">
+                            <face  filter="parentcatid <> 221106">
+              <li aria-current="page">@title</li>
+              </face>
+              </basis>
+            </ol>
+          </nav>
+        </div>
+
+        <h1 id="project-list-hero-title" class="absolute inset-x-0 text-center text-lg leading-9 text-white lg:text-xl"><span data-reveal="up" data-delay="1500" class="block">پروژه های</span><span data-reveal="up" data-delay="1750" class="block">گروه ساختمانی شاهرخی</span></h1>
+        <div class="pointer-events-none absolute bottom-0 left-1/2 z-[3] h-[130px] w-px [clip-path:inset(0_-2px)]" aria-hidden="true">
+          <span class="absolute inset-0 bg-white/40"></span>
+          <span class="animate-scroll-line absolute -left-[0.5px] top-0 h-[60px] w-[2px] bg-white"></span>
+        </div>
+      </section>
+
+      <section class="relative pb-[90px] pt-[93px] lg:pb-[130px] lg:pt-[117px]">
+        <div class="wrap">
+          <ul class="mx-auto grid max-w-[1271px] grid-cols-1 gap-x-[70px] gap-y-[69px] sm:grid-cols-2 lg:grid-cols-3 lg:gap-y-[101px]">
+         
+         
+                <basis core="print" datamembername="db.product-list">
+          <face>
+            <li data-reveal="curtain" data-delay="@rownumber0">
+            <a href="/@link" class="group/pr block">
+              <span class="relative block aspect-[377/267] overflow-hidden rounded-2xl">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                <span class="block size-full overflow-hidden">
+                  <img src="/@type_159" alt="@title" width="377" height="267" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] ease-[cubic-bezier(.22,1,.36,1)] group-hover/pr:scale-110 group-focus-visible/pr:scale-110" />
+                </span>
+              </span>
+              <span class="mt-3.5 block text-center text-base text-white transition-colors group-hover/pr:text-[#e8e8e8] lg:text-lg">@title @prp_61028</span>
+            </a>
+          </li>
+         </face>
+         </basis>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+  
+    <basis core="call" file="footer.inc"></basis>
+
+    <script src="js/common.js"></script>
+  </body>
+</html>

@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<basis core="print" datamembername="cms.seo">
+    <face>
+      <title>
+      @title
+      </title>
+      <meta name="description" content="@description" />
+    </face>
+  </basis>
+  <link rel="canonical" href="http://[##cms.request.full-url##]" />
+    <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js")</script>
+    <link href="css/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="css/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/effects.css" rel="stylesheet" />
+    <link href="css/responsive-banners.css" rel="stylesheet" />
+  </head>
+
+
+<basis core="dbsource" source="basiscore" mid="1" name="db" lid="1" usedforid="2656789 ">
+  <member name="about" type="view" />
+
+</basis>
+<basis core="dbsource" source="basiscore" mid="1" name="db" lid="1" usedforid="2656789">
+  <member name="abouttext" type="view" postsql="select * from [db.abouttext] where prpid=7246" />
+
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="2656789" sourcemid="1">
+  <member name="gallery" type="list" format="4" />
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="2656789" sourcemid="1">
+  <member name="gallery5" type="list" format="4" postsql="select * from [db.gallery5] where ord=5" />
+</basis>
+
+  <body class="bg-[#171717] font-yekan text-white">
+ 
+    <basis core="call" file="header.inc"></basis>
+
+    <main class="relative content-about">
+      <div class="relative">
+      <section data-reveal="hero" data-banner-ratio="1600/760" data-banner-mobile-ratio="500" class="relative h-svh min-h-[560px] overflow-hidden bg-[#171717]">
+       
+       
+       <basis core="print" datamembername="db.gallery">
+        <face filter="ord=1">
+     <div class="hero-img absolute inset-0 overflow-hidden">
+          <div class="hero-img-in absolute inset-0 overflow-hidden">
+            <picture>
+              <source media="(max-width: 767px)" srcset="/@largeimg" width="390" height="500" />
+              <img src="/@largeimg" alt="نمای چوبی و شیشه‌ای ساختمان پروژه‌ای از گروه ساختمانی شاهرخی" width="1600" height="760" loading="lazy" class="hero-cover absolute inset-0 size-full object-cover" />
+            </picture>
+          </div>
+          <div class="absolute inset-0 bg-linear-to-b from-black/45 via-transparent to-black/25" aria-hidden="true"></div>
+        </div>
+        </face>
+       </basis>
+     <basis core="print" datamembername="db.about">
+        <face filter="typeid=150">
+        <h1 class="sr-only">@answer</h1>
+        </face>
+        </basis>
+        <!-- scroll line, same animation as the home hero -->
+        <div class="pointer-events-none absolute bottom-0 left-1/2 z-[3] h-[130px] w-px [clip-path:inset(0_-2px)]" aria-hidden="true">
+          <span class="absolute inset-0 bg-white/40"></span>
+          <span class="animate-scroll-line absolute -left-[0.5px] top-0 h-[60px] w-[2px] bg-white"></span>
+        </div>
+      </section>
+      </div>
+
+      <section class="py-[50px] lg:py-[85px]" aria-labelledby="about-title">
+        <div class="wrap !max-w-[1384px] grid items-center gap-8 lg:grid-cols-[minmax(0,766fr)_minmax(0,597fr)] lg:gap-x-[21px]">
+         
+         <basis core="print" datamembername="db.gallery">
+          <face  filter="ord=6">
+   <div data-reveal="curtain" class="relative aspect-[766/542] overflow-hidden max-lg:order-1 lg:order-2">
+            <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+            <img src="/@largeimg" alt="@name" width="766" height="542" loading="lazy" class="curtain-media size-full object-contain" />
+          </div>
+          </face>
+         </basis>
+       
+          <div class="max-lg:order-2 lg:order-1">
+               <basis core="print" datamembername="db.about">
+        <face filter="typeid=150">
+
+            <h2 id="about-title" data-reveal="right" class="mb-3 text-[16px] font-medium leading-7 text-white">@answer</h2>
+
+            </face>
+            </basis>
+               <basis core="print" datamembername="db.about">
+        <face filter="prpid=7244">
+            <p data-reveal="right" data-delay="150" class="text-justify text-[14px] font-light leading-[26px] text-white lg:leading-6">@answer</p>
+            </face>
+            </basis>
+            <ul data-reveal="up" data-delay="300" class="mt-6 flex w-full items-center justify-between lg:mt-8">
+                <basis core="print" datamembername="db.gallery5">
+          <face  filter="rownumber=1">
+              <li class="w-[40%] lg:w-[248px]"><img src="/@largeimg" alt="@name" width="248" height="49" loading="lazy" class="block h-auto w-full" /></li>
+              </face>
+              </basis>
+              <li class="h-[52px] w-px shrink-0 bg-white/60" aria-hidden="true"></li>
+                     <basis core="print" datamembername="db.gallery5">
+          <face  filter="rownumber=2">
+              <li class="w-[40%] lg:w-[262px]"><img src="/@largeimg" alt="@name" width="262" height="53" loading="lazy" class="block h-auto w-full" /></li>
+              </face>
+              </basis>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-[50px] lg:pb-[84px]" aria-label="چشم‌انداز و ماموریت" data-tabs>
+        <div class="wrap max-md:!px-[22px]">
+          <div data-reveal="curtain" class="relative min-h-[668px] overflow-hidden md:min-h-0 md:aspect-[1384/668]">
+            <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/cta-about-mob.png" width="350" height="668" />
+              <img src="images/about-cta.png" alt="تراس شب‌هنگام با پرگولای مشکی و مبلمان؛ تصویر زمینهٔ چشم‌انداز و ماموریت" width="1384" height="668" loading="lazy" class="curtain-media absolute inset-0 size-full object-cover" />
+            </picture>
+            <div class="absolute inset-0 bg-black/30" aria-hidden="true"></div>
+            <div class="relative flex min-h-[668px] flex-col items-center justify-center px-5 py-10 text-center md:absolute md:inset-0 md:min-h-0 md:px-[12%] md:py-8">
+              <div role="tablist" aria-label="چشم‌انداز و ماموریت" class="mb-8 flex items-center justify-center gap-5 text-[16px] leading-7 md:text-[18px]">
+                <button type="button" role="tab" id="tab-vision" aria-controls="panel-vision" aria-selected="true" data-tab class="transition-colors aria-selected:text-white [&[aria-selected=false]]:text-white/40 hover:text-white">چشم‌انداز</button>
+                <span class="h-7 w-px bg-white/60" aria-hidden="true"></span>
+                <button type="button" role="tab" id="tab-mission" aria-controls="panel-mission" aria-selected="false" data-tab class="transition-colors aria-selected:text-white [&[aria-selected=false]]:text-white/40 hover:text-white">ماموریت</button>
+              </div>
+              <basis core="print" datamembername="db.abouttext">
+                <face filter="rownumber=1">
+ <div id="panel-vision" role="tabpanel" aria-labelledby="tab-vision" class="acc-panel tab-panel" data-open="true"><div class="text-justify text-[14px] font-light leading-[26px] text-white md:text-center md:text-[13px] md:leading-6">
+ 
+  @largetext
+ </div></div>
+             
+                </face>
+              </basis>
+                 <basis core="print" datamembername="db.abouttext">
+                <face filter="rownumber=2">
+              <div id="panel-mission" role="tabpanel" aria-labelledby="tab-mission" class="acc-panel tab-panel"><div class="text-justify text-[14px] font-light leading-[26px] text-white md:text-center md:text-[13px] md:leading-6">
+               @largetext
+              </div></div>
+              </face>
+              </basis>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-[60px] lg:pb-[90px]" aria-labelledby="partners-title">
+        <div class="wrap">
+          <h2 id="partners-title" data-reveal="up" class="mb-8 text-center text-[16px] font-medium leading-7 text-white lg:mb-10">شرکای تجاری</h2>
+        </div>
+        <div data-reveal="up" data-delay="150" id="about-partners" class="swiper wrap !px-0">
+          <div class="swiper-wrapper !ease-linear">
+            <basis core="print" datamembername="db.gallery">
+              <face filter="ord=2">
+   <div class="swiper-slide !flex !w-[160px] items-center justify-center lg:!w-[200px]"><img src="/@largeimg" alt="@name" width="200" height="191" loading="lazy" class="h-auto max-h-[96px] w-full object-contain" /></div>
+             
+              </face>
+            </basis>
+           
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-[60px] lg:pb-[90px]" aria-labelledby="gallery-title">
+        <h2 id="gallery-title" data-reveal="up" class="mb-8 text-center text-[16px] font-medium leading-7 text-white lg:mb-10">گالری تصاویر</h2>
+        <div data-reveal="up" data-delay="150" class="relative">
+          <div class="px-5 md:px-0"><div id="about-gallery" class="swiper gallery-dim">
+            <div class="swiper-wrapper">
+             
+              <basis core="print" datamembername="db.gallery">
+              <face filter="ord=3">
+              <div class="swiper-slide">
+                <a href="/@largeimg" data-fancybox="about-gallery" data-caption="@name" class="block">
+                  <picture>
+                    <source media="(max-width: 767px)" srcset="/@largeimg" width="390" height="500" />
+                    <img src="/@largeimg" alt="@name" width="866" height="522" loading="lazy" class="aspect-[390/500] w-full object-cover md:aspect-[866/522]" />
+                  </picture>
+                </a>
+              </div>
+           </face>
+           </basis>
+            </div>
+          </div></div>
+          <button type="button" data-gal-prev aria-label="تصویر قبلی" class="absolute right-[calc(50%-433px-34px)] top-1/2 z-10 hidden -translate-y-1/2 p-2 text-white md:block max-xl:right-4"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1.5 1.5 8.5 9l-7 7.5"/></svg></button>
+          <button type="button" data-gal-next aria-label="تصویر بعدی" class="absolute left-[calc(50%-433px-34px)] top-1/2 z-10 hidden -translate-y-1/2 p-2 text-white md:block max-xl:left-4"><svg width="10" height="18" viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8.5 1.5 1.5 9l7 7.5"/></svg></button>
+          <div class="about-dots mt-5 flex justify-center" role="group" aria-label="انتخاب تصویر گالری"><button type="button" data-gal-dot="0" aria-label="رفتن به مورد 1" data-active="true" class="about-dot"></button><button type="button" data-gal-dot="1" aria-label="رفتن به مورد 2" data-active="false" class="about-dot"></button><button type="button" data-gal-dot="2" aria-label="رفتن به مورد 3" data-active="false" class="about-dot"></button></div>
+        </div>
+      </section>
+
+      <section class="pb-[70px] lg:pb-[110px]" aria-labelledby="cert-title">
+        <h2 id="cert-title" data-reveal="up" class="mb-8 text-center text-[16px] font-medium leading-7 text-white lg:mb-10">گواهینامه ها و استانداردها</h2>
+        <div data-reveal="up" data-delay="150" class="relative overflow-x-clip">
+          <div id="about-certs" class="swiper">
+            <div class="swiper-wrapper !items-center">
+               <basis core="print" datamembername="db.gallery">
+              <face filter="ord=4">
+              <figure class="swiper-slide cert-slide">
+                <a href="/@largeimg" data-fancybox="about-certs" data-caption="@name" class="block h-[300px] lg:h-[360px]"><img src="/@largeimg" alt="@name" width="203" height="242" loading="lazy" class="size-full object-contain" /></a>
+                <figcaption class="cert-caption mt-4 text-center text-[14px] font-light leading-6 text-white">@name</figcaption>
+              </figure>
+           </face>
+           </basis>
+            </div>
+          </div>
+          <div class="about-dots mt-6 flex justify-center" role="group" aria-label="انتخاب گواهینامه"><button type="button" data-cert-dot="0" aria-label="رفتن به مورد 1" data-active="true" class="about-dot"></button><button type="button" data-cert-dot="1" aria-label="رفتن به مورد 2" data-active="false" class="about-dot"></button><button type="button" data-cert-dot="2" aria-label="رفتن به مورد 3" data-active="false" class="about-dot"></button></div>
+        </div>
+      </section>
+    </main>
+
+
+    <basis core="call" file="footer1.inc"></basis>
+    <script src="js/common.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/jquery.fancybox.min.js"></script>
+    <script src="js/pg-about.js"></script>
+  </body>
+</html>

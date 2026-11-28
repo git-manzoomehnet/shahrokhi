@@ -1,0 +1,31 @@
+<basis core="dbsource" source="trust_login" name="rkey" rkey="[##cms.cookie.rkey##]">
+    <member name="userid1" type="scalar" request="userid"></member>
+</basis>
+
+
+
+
+
+<basis core="dbsource" source="userbehavior" name="db" parentid="[##cms.query.parentid|(0)##]"
+usedforid="[##cms.form.usedforid##]" userid="[##cms.form.userid##]" title="[##cms.form.title##]" comment="_comment"
+username="[##cms.form.name##]" captcha="[##cms.form.captcha##]" captchaid="[##cms.form.captchaid##]"
+mid="[##cms.form.mmmm##]">
+<member name="action" type="scalar" request="comment" />
+<params>
+    <add name="comment" value="[##cms.form.comment##]" />
+</params>
+</basis>
+
+
+
+
+<basis core="print" datamembername="db.action">
+<layout> @child </layout>
+<face filter="Column1='ok'">
+    <p style="text-align:left; font-size:16px; direction: ltr; color: #2DED1C">دیدگاه شما با موفقیت ثبت شد و پس از تأیید مدیر در سایت نمایش داده می‌شود.</p>
+
+</face>
+<face filter="Column1='not ok'">
+    <p style="text-align:left; font-size:16px; direction: ltr; color: #ED1C24">کد امنیتی اشتباه است</p>
+</face>
+</basis>

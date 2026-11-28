@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<basis core="print" datamembername="cms.seo">
+    <face>
+      <title>
+      @title
+      </title>
+      <meta name="description" content="@description" />
+    </face>
+  </basis>
+  <link rel="canonical" href="http://[##cms.request.full-url##]" />
+    <link rel="preload" href="fonts/IRANYekanRegular.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js")</script>
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/effects.css" rel="stylesheet" />
+    <link href="css/responsive-banners.css" rel="stylesheet" />
+         <style>
+#refreshimg {
+  filter: invert();
+}
+      [data-bc-title-container]{
+        width: 100% !important;
+        margin-left: 0 !important;
+
+  float: none !important;
+  font-size: var(--text-xs);
+  line-height: var(--tw-leading, var(--text-xs--line-height));
+  margin-bottom: calc(var(--spacing) * 2);
+      }
+      [data-bc-title-container] [data-bc-question-title],[data-bc-part-related-cell]{
+         margin-left: 0 !important;
+         width: 100% !important;
+      }
+      [data-bc-question]{
+        clear: none !important;
+
+  direction: rtl;
+  width: 50%;
+  float: right;
+
+      }
+       [data-bc-question].w-100{
+        width: 100% !important;
+      
+       }
+       .w-100{
+        width: 100%;
+       }
+      [data-bc-part-container], [data-bc-btn-container]{
+        width: 100% !important;
+      }
+    [data-bc-answer-container] _textarea,  [data-bc-answer-container] input[type="text"], [data-bc-answer-container] input[type="password"], [data-bc-answer-container] input[type="time"], [data-bc-answer-container] input[type="color"], [data-bc-answer-container] input[type="file"], [data-bc-answer-container] select{
+  width: 100% !important;
+  background-color: white !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+      }
+      [data-bc-part-container], [data-bc-btn-container]{
+        width: 100% !important;
+      }
+      [data-bc-answer-container]{
+        width: 96% !important;
+      }
+     [data-bc-items] div:first-child{
+      display: none !important;
+     }
+       [data-bc-items] [data-sys-text]{
+        float: left;
+        margin-right: 7px;
+       }
+       [data-bc-part-related-cell] [data-bc-part-radio]{
+        border: unset !important;
+       }
+       legend {
+  color: #000;
+  text-align: right;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.w100 {
+  width: 100% !important;
+}
+#requestBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+.qclass8 {
+  width: 100%;
+}
+[data-bc-section]{
+padding:10px 0 !important
+}
+.lds-ellipsis1{
+  text-align: center;
+  margin-top: 10px;
+}
+.lds-ellipsis1 .green{
+  color: green;
+}
+.lds-ellipsis1 .red{
+  color: red;
+}
+    </style>
+  </head>
+
+
+  <basis core="dbsource" source="basiscore" mid="10" name="db" lid="1" usedforid="2677787">
+  <member name="address" type="view" />
+</basis>
+<basis core="dbsource" source="media" name="db" lid="1" usedforid="9758" sourcemid="5">
+  <member name="map" type="list" format="4" />
+</basis>
+
+  <body class="bg-[#171717] font-yekan text-white">
+ 
+    <basis core="call" file="header.inc"></basis>
+    <main class="relative">
+      <div class="relative">
+      <section data-reveal="hero" data-banner-ratio="1600/760" data-banner-mobile-ratio="500" class="relative h-svh min-h-[560px] overflow-hidden bg-[#171717]">
+        <div class="hero-img absolute inset-0 overflow-hidden">
+          <div class="hero-img-in absolute inset-0 overflow-hidden">
+            <picture>
+              <source media="(max-width: 767px)" srcset="images/contact-mob.png" width="390" height="500" />
+              <img src="images/hero-contact-desc.png" alt="پرگولای آبی با مبلمان کنار استخر؛ تماس با گروه ساختمانی شاهرخی" width="1600" height="760" loading="lazy" class="hero-cover absolute inset-0 size-full object-cover" />
+            </picture>
+          </div>
+          <div class="absolute inset-0 bg-linear-to-b from-black/40 via-transparent to-black/25" aria-hidden="true"></div>
+        </div>
+        <p data-reveal="up" data-delay="1500" class="absolute inset-x-0 bottom-[150px] text-center text-[20px] font-medium leading-9 text-white">تماس با ما</p>
+        <!-- scroll line, same animation as the home hero -->
+        <div class="pointer-events-none absolute bottom-0 left-1/2 z-[3] h-[130px] w-px [clip-path:inset(0_-2px)]" aria-hidden="true">
+          <span class="absolute inset-0 bg-white/40"></span>
+          <span class="animate-scroll-line absolute -left-[0.5px] top-0 h-[60px] w-[2px] bg-white"></span>
+        </div>
+      </section>
+      </div>
+
+      <section class="relative bg-white pb-[90px] text-ink lg:pb-[126px]" aria-labelledby="contact-title">
+        <div class="absolute inset-x-0 top-0 h-[240px] bg-brand lg:h-[240px]" aria-hidden="true"></div>
+        <div class="wrap relative pt-10 lg:pt-[126px]">
+          <div class="mx-auto max-w-[1272px] bg-white px-5 py-8 shadow-[0_10px_40px_rgb(0_0_0/0.18)] lg:px-[52px] lg:py-[38px] ">
+            <h1 id="contact-title" class="sr-only center-mob">تماس با گروه ساختمانی شاهرخی</h1>
+            <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_501px] lg:gap-x-[70px] center-mob">
+              <dl data-reveal="right">
+                <div class="pb-6">
+                  <dt class="mb-2 text-xs leading-5 text-leaf">دفتر مرکزی</dt>
+                 
+                        <dd class="text-[14px] font-light leading-7 lg:text-[15px]">
+ <basis core="print" datamembername="db.footer">
+                    <face filter="typeid=244">
+                      @answer
+                      </face>
+                      </basis>
+
+
+                      
+                            <basis core="print" datamembername="db.footer">
+                    <face filter="typeid=240">
+                           <a href="tel:@answer" dir="ltr" class="mt-1 inline-block font-medium transition-colors hover:text-leaf">@answer</a>
+                          </face>
+                          </basis>
+                          </dd>
+             
+                    </face>
+                  </basis>
+                   </div>
+                <div class="border-b border-line pb-6">
+                  <dt class="mb-2 text-xs leading-5 text-leaf">کارخانه</dt>
+                  <basis core="print" datamembername="db.address">
+                    <face filter="prpid=8139">
+ <dd class="text-[14px] font-light leading-7 lg:text-[15px]">@answer </dd>
+                    </face>
+                  </basis>
+                 
+                </div>
+                <div class="border-b border-line py-6">
+                  <dt class="mb-2 text-xs leading-5 text-leaf">ساعت کاری</dt>
+
+
+  <basis core="print" datamembername="db.footer">
+                    <face filter="prpid=3087380">
+                  
+                  <dd class="text-[14px] font-light leading-7 lg:text-[15px]">@answer</dd>
+                  </face>
+                  </basis>
+                </div>
+                <!-- <div class="py-6">
+                  <dt class="mb-2 text-xs leading-5 text-leaf">نمایندگی (کیش)</dt>
+                  <dd class="text-[14px] font-light leading-7 lg:text-[15px]">جزیره کیش، لوپ دیدار، برج نگین صدف، طبقه اول، واحد F1D<br /><a href="tel:09122273364" dir="ltr" class="mt-1 inline-block font-medium transition-colors hover:text-leaf">۰۹۱۲ ۲۲۷ ۳۳۶۴</a></dd>
+                </div> -->
+                <div>
+                  <dt class="mb-2 text-xs leading-5 text-leaf ">شبکه‌های اجتماعی</dt>
+                  <dd class="flex items-center gap-6 text-[13px] justify-mob" dir="rtl">
+                         <basis core="print" datamembername="db.footer">
+  <face filter="text = 'اینستاگرام'">
+                    <a href="@largetext" target="_blank" rel="noopener" class="flex items-center gap-2 transition-colors hover:text-leaf"><img src="images/instagram.svg" alt="اینستاگرام شاهرخی" width="22" height="22" loading="lazy" class="[filter:url(#to-ink)]" /></a>
+                    </face>
+                    </basis>
+                      <basis core="print" datamembername="db.footer">
+  <face filter="text = 'لینکدین'">
+                    <a href="@largetext" target="_blank" rel="noopener" class="flex items-center gap-2 transition-colors hover:text-leaf"><img src="images/linkidin.svg" alt="لینکدین شاهرخی" width="26" height="22" loading="lazy" class="[filter:url(#to-ink)]" />
+                      </a>
+                      </face>
+                   </basis>
+                  </dd>
+                </div>
+              </dl>
+
+              <a href="https://maps.google.com/?q=تهرانپارس+فلکه+اول+خیابان+امیری+طائمه+پلاک+109" target="_blank" rel="noopener" aria-label="مشاهدهٔ دفتر مرکزی روی نقشه" data-reveal="curtain" class="group/m relative mx-auto block aspect-[297/309] w-full max-w-[297px] overflow-hidden bg-[#eee] lg:aspect-[501/602] lg:max-w-none">
+                <span class="curtains" aria-hidden="true"><span class="curtain-row" style="top:0.0%;--i:0"><i></i></span><span class="curtain-row" style="top:12.5%;--i:1"><i></i></span><span class="curtain-row" style="top:25.0%;--i:2"><i></i></span><span class="curtain-row" style="top:37.5%;--i:3"><i></i></span><span class="curtain-row" style="top:50.0%;--i:4"><i></i></span><span class="curtain-row" style="top:62.5%;--i:5"><i></i></span><span class="curtain-row" style="top:75.0%;--i:6"><i></i></span><span class="curtain-row" style="top:87.5%;--i:7"><i></i></span></span>
+                
+                <basis core="print" datamembername="db.map">
+                  <face>
+  <picture>
+                  <source media="(max-width: 767px)" srcset="/@largeimg" width="297" height="309" />
+                  <img src="/@largeimg" alt="@name" width="501" height="602" loading="lazy" class="curtain-media size-full object-cover transition-transform duration-[900ms] group-hover/m:scale-105" />
+                </picture>
+                  </face>
+                </basis>
+              
+              </a>
+            </div>
+
+            <hr class="my-8 border-0 border-t border-line lg:my-10" />
+
+            <section aria-labelledby="contact-form-title" data-reveal="up">
+              <h2 id="contact-form-title" class="mb-6 text-lg text-leaf lg:text-xl">فرم ارتباط با ما</h2>
+
+              <p data-form-success hidden role="status" tabindex="-1" class="rounded-lg border border-leaf bg-leaf/10 px-5 py-10 text-center text-base leading-8 text-ink outline-none lg:text-lg">
+                پیام شما با موفقیت ثبت شد.<br />همکاران ما در اولین فرصت با شما تماس خواهند گرفت.
+              </p>
+
+              <form data-contact-form action="#" method="post" novalidate class="requestBox1 gap-x-5 gap-y-5">
+                <p data-form-error hidden role="alert" class="rounded-lg border border-red-600 bg-red-50 px-4 py-3 text-sm text-red-700 md:col-span-2">لطفاً فیلدهای الزامی را به‌درستی تکمیل کنید.</p>
+              
+                
+
+         
+                            <Basis core="schema" run="atclient" schemaUrl="/schema/domainform"
+                                paramUrl="/58927622-B36B-4385-9024-9198914AF158/FA3E7DAE-3753-4938-BEAF-93527AE2D67D/fa/ارتباط-با-ما"
+                                displayMode="new" button="[data-btn-add]" resultSourceId="demo.data">
+                            </Basis>
+
+                            <basis core="callback" run="AtClient" triggers="demo.data" method="onSource"></basis>
+
+                            <Basis core="api"
+                                url="/schema/domainform/58927622-B36B-4385-9024-9198914AF158/fa/editobject"
+                                method="post" run="atclient"
+                                body="object_edit={##edit.object.value##}&captcha={##edit.object.captcha##}&captchaid={##edit.object.captchaid##}"
+                                content-type="application/x-www-form-urlencoded" triggers="edit.object"
+                                if="{##edit.object##}" OnProcessed="OnProcessedEditObject1">
+                            </Basis>
+ <div data-bc-question="" class="qclass8">
+                                <div data-bc-title-container=""><span data-sys-text="">کد امنیتی </span></div>
+
+                                <div id="requestBox" class="captchaContainerclass captcha-sefaresh2 captcha-sefaresh"
+                                    style="margin-bottom: 20px;" data-bc-answer-container=""
+                                    data-bc-schema-info-multi="0" data-bc-schema-info-word="58"
+                                    data-bc-schema-info-part="1" data-bc-schema-info-part-0-type="text">
+                                    <basis core="dbsource" source="trust_login" name="captcha2">
+                                        <member name="code2" type="scalar" request="captcha"></member>
+                                    </basis>
+                                                        <input type="text" class="codeinputm" name="captcha"
+                                                placeholder="کد امنیتی را وارد نمایید .." required />
+                                                <span id="refreshimg">
+    <img src="/images/ref.png" class="refressh refressh1 "  alt="refreshimg"
+                                                title="refreshimg" /></span>
+                        <span class="load-captcha">
+                                    <basis datamembername="captcha2.code2" core="print">
+                                        <face>
+
+                                            <img src="/@captcha" width="88" height="44" class="captcha-sefaresh"
+                                                alt="captcha" title="captcha" />
+
+                                        
+                                            <input type="hidden" name="captchaid" value="@captcha" />
+                                        </face>
+                                    </basis>
+</span>
+
+
+                                </div>
+                            </div>
+
+
+                <button  data-btn-add class="w-100 h-14 rounded-t-xl bg-brand text-sm text-white transition-colors hover:bg-leaf md:col-span-2">ارسال پیام</button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <basis core="call" file="footer.inc"></basis>
+
+    <script src="js/common.js"></script>
+    <script src="js/forms.js"></script>
+
+
+      <script  src="/_js/jquery/jquery-3.7.1.js"></script>
+      <script  src="/_js/basiscore-2.15.0.js"></script>
+  <script  >
+        const host = {
+            settings: {
+                "connection.web.trust_login": "https://basispanel.ir/apicms",
+                "default.dmnid": 5020,
+                "default.dbsource.verb": "post",
+                "default.binding.regex": "\\{##([^#]*)##\\}"
+            }
+        };
+
+        function onSource(args) {
+ const captcha = document.querySelector("#requestBox input[name='captcha']").value;
+ const captchaid = document.querySelector("#requestBox input[name='captchaid']").value;
+  //  alert(captcha);
+  //  alert(captchaid);
+ const stringJson = JSON.stringify(args.source?.rows[0]);
+ $bc.setSource('edit.object', {
+ value: stringJson,
+ captcha: captcha,
+ captchaid: captchaid
+ })
+ }
+
+ async function OnProcessedEditObject1(args) {
+ const response = args.response;
+ const json = await response.json();
+
+//  alert("errorid : " + json.errorid + " , message : " + json.message)
+
+ if (json.errorid == 6) {
+ $(".requestBox1").append('<div class="lds-ellipsis1"> <div class="backkkkk"><div class="lds-ellipsis green"> اطلاعات شما با موفقیت ثبت شد.کارشناسان ما با شما تماس خواهند گرفت. <div></div><div></div><div></div><div></div></div></div></div>')
+
+ setTimeout(function () { $(".lds-ellipsis1").remove() }, 6000);
+ }
+ if (json.errorid == 4) {
+ $(".requestBox1").append('<div class="lds-ellipsis1"> <div class="backkkkk"><div class="lds-ellipsis lds-ellipsisrr red"> کد امنیتی را وارد کنید <div></div><div></div><div></div><div></div></div></div></div>')
+
+ setTimeout(function () { $(".lds-ellipsis1").remove() }, 6000);
+ }
+ if (json.errorid == 15) {
+ $(".requestBox1").append('<div class="lds-ellipsis1"> <div class="backkkkk"><div class="lds-ellipsis lds-ellipsisrr red"> کد امنیتی را به درستی وارد کنید <div></div><div></div><div></div><div></div></div></div></div>')
+
+ setTimeout(function () { $(".lds-ellipsis1").remove() }, 6000);
+ }
+ }
+</script>
+
+<script>
+ 	$(document).ready(function (e) {
+			$("#refreshimg").click(function (e) {
+				$(".load-captcha").load("/captcha.bc?type=1")
+			})
+		})
+    </script>
+
+
+     <basis core="dbsource" source="basiscore" name="db" lid="1" mid="1" usedforid="9758" >
+    <member request="json-ld" type="scalar" name="json"  />
+  </basis>
+  
+  <script  type="application/ld+json" >
+   [##db.json.Column1##]
+    </script>
+  </body>
+</html>

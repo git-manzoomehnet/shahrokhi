@@ -1,0 +1,46 @@
+@media (max-width: 1279px) {
+  [data-reveal="hero"] {
+    height: auto;
+    min-height: 0;
+  }
+
+  #hero {
+    aspect-ratio: 1600 / 900;
+  }
+
+  [data-banner-ratio="1600/760"] {
+    aspect-ratio: 1600 / 760;
+  }
+
+  [data-banner-ratio="1600/758"] {
+    aspect-ratio: 1600 / 758;
+  }
+
+  #hero .swiper-slide > img,
+  #hero .swiper-slide > picture > img,
+  [data-reveal="hero"] .hero-cover {
+    object-fit: cover;
+  }
+
+  #hero .hero-tiles {
+    display: none;
+  }
+
+  [data-reveal="hero"] .hero-img-in {
+    transform: none !important;
+  }
+
+  [data-reveal="hero"] .hero-cover {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  #hero {
+    aspect-ratio: 390 / 844;
+  }
+
+  [data-banner-mobile-ratio="500"] {
+    aspect-ratio: 390 / 500;
+  }
+}
